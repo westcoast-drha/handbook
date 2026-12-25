@@ -29,7 +29,8 @@ button{min-height:44px;border:0;border-radius:22px;padding:8px 20px;font-weight:
 .hero{padding-top:14px;padding-bottom:0}
 nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
-#lang{background:#fff;color:#8a1637;padding:4px 18px}nav{padding-bottom:14px}@media(max-width:640px){nav a:first-child{order:-2}#lang{order:-1}}
+#lang{display:flex;border:1px solid #fff;border-radius:23px}#lang button{background:none;color:#fff;padding:4px 14px}#lang button[aria-pressed=true]{background:#fff;color:#8a1637}
+nav{padding-bottom:14px}@media(max-width:700px){nav{column-gap:16px;font-size:15px}nav a:first-child{order:-2}#lang{order:-1}nav:after{content:"";order:-1;flex-basis:100%}}
 nav a:hover{text-decoration:underline}
 nav a:first-child{font-weight:800;font-size:18px;margin-right:auto}
 .top{display:grid;gap:24px;padding-top:clamp(24px,4vw,56px)}
@@ -79,7 +80,7 @@ dl{margin:12px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px
 </head>
 <body>
 <header class="band hero"><div class="in">
-<nav aria-label="Chính"><a href="#trang-chu">The Smile Handbook</a><a href="#huong-dan" data-u="nav1">Hướng dẫn</a><a href="#khan-cap" data-u="nav2">Khẩn cấp</a><a href="#hang-ngay" data-u="nav3">Hằng ngày</a><a href="#hoi-dap" data-u="nav4">Hỏi đáp</a><button id="lang" lang="en">English</button></nav>
+<nav aria-label="Chính"><a href="#trang-chu">The Smile Handbook</a><a href="#huong-dan" data-u="nav1">Hướng dẫn</a><a href="#khan-cap" data-u="nav2">Khẩn cấp</a><a href="#hang-ngay" data-u="nav3">Hằng ngày</a><a href="#hoi-dap" data-u="nav4">Hỏi đáp</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav>
 <div class="top" id="top"><div>
 <h1 data-u="h1">Chăm sóc răng miệng sau khi rời ghế nha khoa</h1>
 <p data-u="lead">Việc cần làm, việc nên tránh và dấu hiệu phải gọi bác sĩ, theo từng điều trị.</p>
@@ -306,13 +307,13 @@ $('go').onclick=()=>{if(end){tick();clearInterval(id);end=0}else{if(!left)left=1
 const setLang=l=>{lang=l;const vi=l==='vi',C=CONTACT.filter(c=>c[2]);U=UI[l];T=vi?T_VI:T_EN;
  document.documentElement.lang=l;document.title='The Smile Handbook';
  document.querySelectorAll('[data-u]').forEach(e=>e.textContent=U[e.dataset.u]);$('q').placeholder=U.ph;
- $('lang').textContent=vi?'English':'Tiếng Việt';$('lang').lang=vi?'en':'vi';
+ document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
  $('day').innerHTML=U.day.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
  $('sos').innerHTML=(vi?SOS_VI:SOS_EN).map(([h,a])=>`<div><h3>${h}</h3><ol>${ul(a)}</ol></div>`).join('');
  $('faq').innerHTML=(vi?FAQ_VI:FAQ_EN).map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
  $('cbox').hidden=!C.length;$('contact').innerHTML=C.map(c=>`<dt>${c[vi?0:1]}</dt><dd></dd>`).join('');
  C.forEach((c,i)=>$('contact').querySelectorAll('dd')[i].textContent=c[2]);draw();tick();show()};
-$('lang').onclick=()=>{setLang(lang==='vi'?'en':'vi');try{localStorage.setItem('smile-lang',lang)}catch{}};
+$('lang').onclick=e=>{const l=e.target.dataset.l;if(!l||l===lang)return;setLang(l);try{localStorage.setItem('smile-lang',lang)}catch{}};
 let first=/^vi/i.test(navigator.language)?'vi':'en';try{first=localStorage.getItem('smile-lang')||first}catch{}
 
 const hot=window.claude?.hot;hot?.snapshot(()=>({q:$('q').value,g:cat,left}));
