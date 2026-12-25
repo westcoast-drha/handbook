@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Smile Handbook</title>
+<title>Patient’s Handbook</title>
 <meta name="claude:search" content="Website song ngữ Việt - Anh cho bệnh nhân nha khoa: hướng dẫn chăm sóc sau nhổ răng, trám, chữa tủy, bọc sứ, implant, niềng răng, và xử trí khẩn cấp. Người đọc tìm theo chủ đề, xem từng mốc hồi phục, sao chép hướng dẫn để gửi tin nhắn và dùng đồng hồ chải răng 2 phút. Nền đỏ mâm xôi với hình nụ cười lớn. Dental patient education, aftercare handbook.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
 <style>
@@ -80,7 +80,7 @@ dl{margin:12px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px
 </head>
 <body>
 <header class="band hero"><div class="in">
-<nav aria-label="Chính"><a href="#trang-chu">The Smile Handbook</a><a href="#huong-dan" data-u="nav1">Hướng dẫn</a><a href="#khan-cap" data-u="nav2">Khẩn cấp</a><a href="#hang-ngay" data-u="nav3">Hằng ngày</a><a href="#hoi-dap" data-u="nav4">Hỏi đáp</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav>
+<nav aria-label="Chính"><a href="#trang-chu">Patient’s Handbook</a><a href="#huong-dan" data-u="nav1">Hướng dẫn</a><a href="#khan-cap" data-u="nav2">Khẩn cấp</a><a href="#hang-ngay" data-u="nav3">Hằng ngày</a><a href="#hoi-dap" data-u="nav4">Hỏi đáp</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav>
 <div class="top" id="top"><div>
 <h1 data-u="h1">Chăm sóc răng miệng sau khi rời ghế nha khoa</h1>
 <p data-u="lead">Việc cần làm, việc nên tránh và dấu hiệu phải gọi bác sĩ, theo từng điều trị.</p>
@@ -305,7 +305,7 @@ $('go').onclick=()=>{if(end){tick();clearInterval(id);end=0}else{if(!left)left=1
 
 // Ngôn ngữ
 const setLang=l=>{lang=l;const vi=l==='vi',C=CONTACT.filter(c=>c[2]);U=UI[l];T=vi?T_VI:T_EN;
- document.documentElement.lang=l;document.title='The Smile Handbook';
+ document.documentElement.lang=l;document.title='Patient’s Handbook';
  document.querySelectorAll('[data-u]').forEach(e=>e.textContent=U[e.dataset.u]);$('q').placeholder=U.ph;
  document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
  $('day').innerHTML=U.day.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
