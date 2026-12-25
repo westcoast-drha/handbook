@@ -1,9 +1,10 @@
 """Tạo trang chính và các trang hướng dẫn. Chạy: python3 build.py
 Thêm hướng dẫn mới: thêm một mục vào GUIDES. **chữ** là in đậm. Mục có 'call' được tô nổi bật."""
 import re, os, html
+SIGN = 'Dr. Thanh Ha'  # tên ký cuối mọi bài
 GUIDES = [{
  'slug': 'filling',
- 'vi': {'title': 'Hướng dẫn chăm sóc sau khi trám răng', 'sub': 'Composite / Inlay-onlay sứ', 'sign': 'Bác sĩ T.T.Ha',
+ 'vi': {'title': 'Hướng dẫn chăm sóc sau khi trám răng', 'sub': 'Composite / Inlay-onlay sứ',
   'intro': ['Răng bạn vừa được điều trị vẫn còn tủy sống (mạch máu và thần kinh bên trong răng), nên cần một thời gian để thích nghi và ổn định trở lại. Đặc biệt với những lỗ sâu lớn nằm sát tủy, răng sẽ nhạy cảm hơn và cần thời gian phục hồi lâu hơn so với các lỗ sâu nông.', 'Vui lòng tuân thủ các hướng dẫn dưới đây để bảo vệ miếng trám và giúp răng phục hồi tốt nhất.'],
   'sections': [
    ('Trong những giờ đầu tiên, sau gây tê tại chỗ', ['**Tránh ăn nhai, uống đồ nóng khi thuốc tê vẫn còn tác dụng** để tránh chấn thương do cắn vào mô mềm hoặc bị bỏng niêm mạc miệng.', '**Đối với trẻ em** – Phụ huynh vui lòng trông bé, không để bé cắn môi, má, lưỡi khi còn tê.']),
@@ -13,7 +14,7 @@ GUIDES = [{
    ('Vệ sinh răng miệng hằng ngày', ['**Chải răng** – Vẫn duy trì chải răng đều đặn 2 lần/ngày bằng bàn chải lông mềm và kem đánh răng có fluoride. Chải nhẹ nhàng quanh khu vực vừa điều trị nếu nướu còn nhạy cảm.', '**Dùng chỉ nha khoa** – Tiếp tục làm sạch kẽ răng mỗi ngày. Đưa chỉ nhẹ nhàng, không giật mạnh tại kẽ răng có miếng trám/miếng trám sứ.']),
    ('Khi nào cần liên hệ ngay với bác sĩ?', ['Đau nhức dữ dội, đau tự phát (đặc biệt về đêm) hoặc không giảm khi dùng thuốc giảm đau.', 'Ê buốt không giảm sau 1 tuần, ngày càng nặng hơn, hoặc mỗi lần ăn uống nóng/lạnh xong vẫn còn đau kéo dài.', 'Khớp cắn cộm vướng không hết, cạnh miếng trám sắc nhọn làm rát lưỡi/má, hoặc bị lỏng, sứt mẻ, bong ra.', 'Sưng nướu, sưng mặt hoặc xuất hiện dịch/mủ quanh vùng răng điều trị.'], 'call')],
   'note': ('Lưu ý với lỗ sâu sát tủy', 'Với lỗ sâu lớn sát tủy, bác sĩ đã cố gắng bảo tồn tủy răng bằng thủ thuật che tủy (đặt vật liệu bảo vệ tủy trực tiếp hoặc gián tiếp). Tuy vậy, một số răng về sau vẫn có thể bị viêm tủy không hồi phục (đau dữ dội hoặc đau âm ỉ kéo dài) hoặc hoại tử tủy (có thể không đau, hoặc sưng, nổi mụn mủ ở nướu), và khi đó cần điều trị tủy. Vui lòng tái khám đúng hẹn, kể cả khi răng không đau, để bác sĩ kiểm tra và phát hiện sớm.')},
- 'en': {'title': 'Care instructions after a dental filling', 'sub': 'Composite / Ceramic inlay-onlay', 'sign': 'Dr. T.T.Ha',
+ 'en': {'title': 'Care instructions after a dental filling', 'sub': 'Composite / Ceramic inlay-onlay',
   'intro': ['Your newly treated tooth still has a vital pulp (the blood vessels and nerve inside the tooth), so it needs some time to adapt and settle down. In particular, teeth with deep cavities close to the pulp are more sensitive and take longer to recover than teeth with shallow cavities.', 'Please follow the instructions below to protect your filling and help your tooth recover as well as possible.'],
   'sections': [
    ('In the first few hours, after local anaesthesia', ['**Do not chew food or have hot drinks while you are still numb**, to avoid injuring yourself by biting the soft tissues or burning the mucous membrane in your mouth.', '**For children** – Parents, please keep an eye on your child and do not let them bite their lips, cheeks or tongue while they are still numb.']),
@@ -92,7 +93,7 @@ def article(g, l):
     d = g[l]; out = f'<article class="doc" lang="{l}" data-t="{l}">' + ''.join(f'<p>{fmt(p)}</p>' for p in d['intro'])
     for h, items, *k in d['sections']:
         out += f'<section{f" class=call id=call-{l}" if k else ""}><h2>{fmt(h)}</h2><ul>' + ''.join(f'<li>{fmt(i)}</li>' for i in items) + '</ul></section>'
-    return out + f'<section class="note"><h2>{fmt(d["note"][0])}</h2><p>{fmt(d["note"][1])}</p></section><p class="sign">{d["sign"]}</p></article>'
+    return out + f'<section class="note"><h2>{fmt(d["note"][0])}</h2><p>{fmt(d["note"][1])}</p></section><p class="sign">{SIGN}</p></article>'
 
 for g in GUIDES:
     jump = {'vi': 'Khi nào cần liên hệ ngay?', 'en': 'When to contact us right away'}
