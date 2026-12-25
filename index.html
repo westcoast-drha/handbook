@@ -1,36 +1,47 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-l="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Patient’s Handbook</title>
-<meta name="description" content="Patient’s Handbook. Nội dung đang được biên soạn. Content is being prepared.">
+<meta name="description" content="Hướng dẫn dành cho bệnh nhân. Guides for patients.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#111c28);--ink:light-dark(#26384a,#dfe6ec);--soft:light-dark(#f3f0ea,#182634);--line:light-dark(#e2dcd2,#31424f);--brand:#234c74;--link:light-dark(#2a5a88,#a3c4e0);--tan:#d9c0a3;--pale:light-dark(#e2eaf1,#21364a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--brand);color:#fff;font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+:root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#111c28);--ink:light-dark(#26384a,#dfe6ec);--line:light-dark(#e2dcd2,#31424f);--brand:#234c74;--link:light-dark(#2a5a88,#a3c4e0);--tan:#d9c0a3;--pale:light-dark(#e2eaf1,#21364a);--soft:light-dark(#f3f0ea,#182634)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.home{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--brand);color:#fff}
 .in{width:100%;max-width:1240px;margin:auto}
 .bar{background:#fff;padding:12px max(5vw,16px);border-bottom:2px solid var(--tan)}
 nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
 nav a{color:#234c74;font-size:20px;font-weight:600;text-decoration:none}
 #lang{display:flex;flex:none;border:1px solid #234c74;border-radius:23px}
-#lang button{min-height:44px;border:0;border-radius:22px;padding:4px 14px;font:inherit;font-weight:600;background:none;color:#234c74;cursor:pointer}
+#lang button{min-height:44px;border:0;border-radius:22px;padding:4px 14px;font:600 16px "Be Vietnam Pro",system-ui,sans-serif;background:none;color:#234c74;cursor:pointer}
 #lang button[aria-pressed=true]{background:#234c74;color:#fff}
-.bar :focus-visible{outline:3px solid #234c74;outline-offset:3px}
-main{flex:1;display:flex;padding:clamp(28px,5vw,64px) max(5vw,16px)}
-.top{display:grid;gap:36px;align-items:center}
-h1{margin:0;font-size:clamp(36px,5vw,52px);font-weight:600;line-height:1.12;letter-spacing:-.01em}
-p{margin:16px 0 0;font-size:18px;max-width:46ch}
-svg{display:block;width:100%;height:auto;overflow:visible}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}.bar :focus-visible{outline-color:#234c74}.home main :focus-visible,.head :focus-visible{outline-color:#fff}
+html[data-l=vi] [data-t=en],html[data-l=en] [data-t=vi]{display:none!important}
+h1,h2{margin:0;font-weight:600;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:clamp(21px,2.4vw,25px)}
+.home main{flex:1;display:flex;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.top{display:grid;gap:36px;align-items:center}.top p{margin:14px 0 24px;font-size:18px}
+.top svg{display:block;width:100%;height:auto;overflow:visible}
 @media(min-width:860px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+.go{display:block;background:#fff;color:#234c74;border-radius:14px;padding:18px 22px;text-decoration:none;font-weight:600;font-size:18px;line-height:1.4}.go+.go{margin-top:12px}
+.go small{display:block;font-weight:400;font-size:15px;color:#4b6178}.go:hover{background:#f3f0ea}
+.head{background:var(--brand);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.head p{margin:10px 0 0;font-size:18px}.head a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margin-top:12px}
+.doc{max-width:760px;margin:auto;padding:clamp(24px,4vw,48px) 16px}
+.doc p{margin:0 0 14px}.doc section{padding-top:22px;margin-top:22px;border-top:1px solid var(--line)}
+.doc ul{margin:12px 0 0;padding-left:20px}.doc li+li{margin-top:12px}.doc li::marker{color:var(--link)}.doc b{font-weight:600}
+.doc section h2{color:var(--link)}
+.doc .call,.doc .note{border:0;border-radius:16px;padding:24px}.doc .call{background:var(--pale);margin-top:32px}.doc .note{background:var(--soft)}
+.doc .note p{margin:10px 0 0}.sign{text-align:right;font-weight:600;padding-top:20px}
+@media print{.bar #lang,.head a{display:none}.head{background:none;color:#000;padding:0 16px}}
 </style>
 </head>
-<body>
+<body class="home">
 <div class="bar"><nav class="in"><a href="./">Patient’s Handbook</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div>
-<main><div class="in top"><div><h1 id="title">Nội dung đang được biên soạn</h1><p id="sub">Trang sẽ sớm có thông tin dành cho bệnh nhân.</p></div>
-<svg viewBox="0 0 1200 640" aria-hidden="true">
+<main><div class="in top"><div><div lang="vi" data-t="vi"><h1>Hướng dẫn dành cho bệnh nhân</h1><p>Chọn hướng dẫn phù hợp với điều trị của bạn.</p><a class="go" href="filling/">Hướng dẫn chăm sóc sau khi trám răng<small>Composite / Inlay-onlay sứ</small></a></div><div lang="en" data-t="en"><h1>Guides for patients</h1><p>Choose the guide for your treatment.</p><a class="go" href="filling/">Care instructions after a dental filling<small>Composite / Ceramic inlay-onlay</small></a></div></div><svg viewBox="0 0 1200 640" aria-hidden="true">
 <defs><clipPath id="m"><path d="M80 130Q340 40 600 100Q860 40 1120 130Q1040 560 600 570Q160 560 80 130Z"/></clipPath>
 <linearGradient id="t" x2="0" y2="1"><stop stop-color="#f7efe4"/><stop offset=".5" stop-color="#fff"/></linearGradient>
 <linearGradient id="h" x2="0" y2="1"><stop stop-color="#ecdcc8"/><stop offset="1" stop-color="#c9ab89"/></linearGradient></defs>
@@ -41,16 +52,14 @@ svg{display:block;width:100%;height:auto;overflow:visible}
 </svg>
 </div></main>
 <script>
-{
-const $=i=>document.getElementById(i);
-let teeth='',xL=600,xR=600;
+{const $=i=>document.getElementById(i);let teeth='',xL=600,xR=600;
 [[112,175],[96,160],[92,166],[82,145],[78,125],[70,105]].forEach(([w,h],i)=>{const y=170+i*7,p=x=>`<path d="M${x+4} ${y+16}Q${x+w/2} ${y-22} ${x+w-4} ${y+16}L${x+w-3} ${y+h-22}Q${x+w-6} ${y+h} ${x+w-28} ${y+h}H${x+28}Q${x+6} ${y+h} ${x+3} ${y+h-22}Z" fill="url(#t)" stroke="#ddd2c8" stroke-width="3"/>`;xL-=w;teeth+=p(xL)+p(xR);xR+=w});
-$('teeth').innerHTML=teeth;
-const UI={vi:['Nội dung đang được biên soạn','Trang sẽ sớm có thông tin dành cho bệnh nhân.'],en:['Content is being prepared','Information for patients will be here soon.']};
-const setLang=l=>{document.documentElement.lang=l;[$('title').textContent,$('sub').textContent]=UI[l];document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
-$('lang').onclick=e=>{const l=e.target.dataset.l;if(!l)return;setLang(l);try{localStorage.setItem('smile-lang',l)}catch{}};
-let first=/^vi/i.test(navigator.language)?'vi':'en';try{first=localStorage.getItem('smile-lang')||first}catch{}
-setLang(first==='en'?'en':'vi');
+$('teeth').innerHTML=teeth;}
+{
+const root=document.documentElement,set=l=>{root.lang=root.dataset.l=l;document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
+document.getElementById('lang').onclick=e=>{const l=e.target.dataset.l;if(!l)return;set(l);try{localStorage.setItem('smile-lang',l)}catch{}};
+let l=/^vi/i.test(navigator.language)?'vi':'en';try{l=localStorage.getItem('smile-lang')||l}catch{}
+set(l==='en'?'en':'vi');
 }
 </script>
 </body>
