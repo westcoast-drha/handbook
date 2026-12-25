@@ -4,90 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Patient’s Handbook</title>
-<meta name="claude:search" content="Website song ngữ Việt - Anh cho bệnh nhân nha khoa: hướng dẫn chăm sóc sau nhổ răng, trám, chữa tủy, bọc sứ, implant, niềng răng, và xử trí khẩn cấp. Người đọc tìm theo chủ đề, xem từng mốc hồi phục, sao chép hướng dẫn để gửi tin nhắn và dùng đồng hồ chải răng 2 phút. Nền xanh navy dịu và trắng ngà với hình nụ cười lớn. Dental patient education, aftercare handbook.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<meta name="description" content="Patient’s Handbook. Nội dung đang được biên soạn. Content is being prepared.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#111c28);--ink:light-dark(#26384a,#dfe6ec);--soft:light-dark(#f3f0ea,#182634);--line:light-dark(#e2dcd2,#31424f);--brand:#234c74;--link:light-dark(#2a5a88,#a3c4e0);--tan:#d9c0a3;--pale:light-dark(#e2eaf1,#21364a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
-.in{max-width:1240px;margin:auto}
-h1,h2,h3,p,ul,ol{margin:0}
-h1,h2{letter-spacing:-.01em;font-weight:600;line-height:1.12;text-wrap:balance}
-h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:19px;line-height:1.3}
-a{color:var(--link)}
-p{max-width:66ch}
-[hidden]{display:none!important}
-button,input{font:inherit;color:inherit}
-button{min-height:44px;border:0;border-radius:22px;padding:8px 20px;font-weight:600;cursor:pointer;background:var(--brand);color:#fff}
-:focus-visible{outline:3px solid var(--link);outline-offset:3px}
-.hero,footer{background:var(--brand);color:#fff}
-.hero :focus-visible,footer :focus-visible{outline-color:#fff}
-.hero a,footer a{color:#fff}
-.hero{padding-top:0;padding-bottom:0}
-.bar{background:#fff;padding:8px max(5vw,16px);border-bottom:2px solid var(--tan)}.bar a{color:#26384a}.bar :focus-visible{outline-color:#234c74}.bar nav a:first-child{color:#234c74;font-size:20px;font-weight:600}
-nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}
-nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
-#lang{display:flex;border:1px solid var(--brand);border-radius:23px}#lang button{background:none;color:#234c74;padding:4px 14px}#lang button[aria-pressed=true]{background:var(--brand);color:#fff}
-@media(max-width:700px){nav{column-gap:16px;font-size:15px}nav a:first-child{order:-2}#lang{order:-1}nav:after{content:"";order:-1;flex-basis:100%}}
-nav a:hover{text-decoration:underline}
-nav a:first-child{font-weight:800;font-size:18px;margin-right:auto}
-.top{display:grid;gap:24px;padding-top:clamp(24px,4vw,56px)}
-.top p{margin:16px 0 22px;font-size:17px}
-.top input{width:100%;max-width:480px;min-height:54px;border:0;border-radius:27px;padding:0 24px;background:#fff;color:#26384a}
-.top input::placeholder{color:#4b6178}
-.top label{display:block;font-weight:600;margin-bottom:8px}
-.top svg{display:block;overflow:visible;width:100%;height:auto;margin-bottom:-4px}
-@media(min-width:860px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center}.top>div{padding-bottom:48px}.top svg{margin-bottom:24px}}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 12px}
-.chips button{background:var(--soft);color:var(--ink)}
-.chips button[aria-pressed=true]{background:var(--brand);color:#fff}
-.list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:40px}
-.list a{display:block;padding:18px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;height:100%}
-.list h3{color:var(--link)}.list a:hover h3{text-decoration:underline}
-.soft{background:var(--soft)}
-.sos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:32px 40px;margin-top:28px}
-.sos ol,.sos ul,.two ul{padding-left:22px;margin-top:8px}
-li+li{margin-top:6px}.list li+li{margin:0}
-.call{background:var(--pale);color:var(--ink);border-radius:16px;padding:22px 24px;margin-top:32px}
-.call p,.call ul{margin-top:8px}.call ul{padding-left:22px}
-.day{display:grid;gap:36px 64px;margin-top:28px}
-@media(min-width:860px){.day{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.day li b{display:block}
-.timer{background:var(--brand);color:#fff;border-radius:24px;padding:28px;text-align:center;align-self:start}
-.timer output{display:block;font-size:72px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums}
-.timer p{margin:4px auto 16px}
-.timer button{background:#fff;color:var(--brand)}.timer :focus-visible{outline-color:#fff}
-.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 20px}
-.quad i{height:12px;border-radius:6px;background:#56799b;overflow:hidden}
-.quad i b{display:block;height:100%;width:0;background:#fff}
-details{border-bottom:1px solid var(--line)}
-summary{padding:16px 0;font-weight:600;cursor:pointer}details p{padding-bottom:18px}
-.time{list-style:none;padding:0;margin:20px 0 40px}
-.time li{display:grid;grid-template-columns:minmax(0,1fr);gap:2px 24px;padding:14px 0;border-top:1px solid var(--line);margin:0}
-.time b{color:var(--link);font-size:18px}
-@media(min-width:640px){.time li{grid-template-columns:200px minmax(0,1fr)}.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.two{display:grid;gap:28px 48px}
-.head{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:18px}
-#topic .lead{font-size:18px;margin-top:14px}#topic .two+.call{margin-bottom:28px}
-.back{display:inline-flex;min-height:44px;align-items:center;margin-bottom:8px}
-#topic h2{font-size:24px}
-footer .in{display:grid;gap:28px 64px}
-@media(min-width:760px){footer .in{grid-template-columns:1fr 1fr}}
-dl{margin:12px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px}dt{font-weight:600}dd{margin:0;border-bottom:1px solid #7f9ab3;min-height:1.6em}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--brand);color:#fff;font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.in{width:100%;max-width:1240px;margin:auto}
+.bar{background:#fff;padding:12px max(5vw,16px);border-bottom:2px solid var(--tan)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav a{color:#234c74;font-size:20px;font-weight:600;text-decoration:none}
+#lang{display:flex;flex:none;border:1px solid #234c74;border-radius:23px}
+#lang button{min-height:44px;border:0;border-radius:22px;padding:4px 14px;font:inherit;font-weight:600;background:none;color:#234c74;cursor:pointer}
+#lang button[aria-pressed=true]{background:#234c74;color:#fff}
+.bar :focus-visible{outline:3px solid #234c74;outline-offset:3px}
+main{flex:1;display:flex;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.top{display:grid;gap:36px;align-items:center}
+h1{margin:0;font-size:clamp(36px,5vw,52px);font-weight:600;line-height:1.12;letter-spacing:-.01em}
+p{margin:16px 0 0;font-size:18px;max-width:46ch}
+svg{display:block;width:100%;height:auto;overflow:visible}
+@media(min-width:860px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
 </style>
 </head>
 <body>
-<div class="bar"><div class="in"><nav aria-label="Chính"><a href="#trang-chu">Patient’s Handbook</a><a href="#huong-dan" data-u="nav1">Hướng dẫn</a><a href="#khan-cap" data-u="nav2">Khẩn cấp</a><a href="#hang-ngay" data-u="nav3">Hằng ngày</a><a href="#hoi-dap" data-u="nav4">Hỏi đáp</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div></div>
-<header class="band hero"><div class="in">
-<div class="top" id="top"><div>
-<h1 data-u="h1">Chăm sóc răng miệng sau khi rời ghế nha khoa</h1>
-<p data-u="lead">Việc cần làm, việc nên tránh và dấu hiệu phải gọi bác sĩ, theo từng điều trị.</p>
-<label for="q" data-u="ask">Bạn vừa làm gì, hoặc đang bị gì?</label>
-<input id="q" type="search" placeholder="Ví dụ: nhổ răng, ê buốt, khay" autocomplete="off">
-</div>
+<div class="bar"><nav class="in"><a href="./">Patient’s Handbook</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div>
+<main><div class="in top"><div><h1 id="title">Nội dung đang được biên soạn</h1><p id="sub">Trang sẽ sớm có thông tin dành cho bệnh nhân.</p></div>
 <svg viewBox="0 0 1200 640" aria-hidden="true">
 <defs><clipPath id="m"><path d="M80 130Q340 40 600 100Q860 40 1120 130Q1040 560 600 570Q160 560 80 130Z"/></clipPath>
 <linearGradient id="t" x2="0" y2="1"><stop stop-color="#f7efe4"/><stop offset=".5" stop-color="#fff"/></linearGradient>
@@ -96,230 +38,19 @@ dl{margin:12px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px
 <path d="M80 130Q340 40 600 100Q860 40 1120 130Q1040 560 600 570Q160 560 80 130Z" fill="none" stroke="#d79a9b" stroke-width="52" stroke-linejoin="round"/>
 <path d="M190 400Q330 588 600 592Q760 590 880 530" fill="none" stroke="#e8c3c0" stroke-width="12" stroke-linecap="round"/>
 <g transform="rotate(-14 800 360)"><path d="M590 296h210v52H590z" fill="#cfe3f7"/><path d="M600 290v56m26-56v56m26-56v56m26-56v56m26-56v56m26-56v56m26-56v56m26-56v56" stroke="#fff" stroke-width="15"/><path d="M588 346h232q60 0 110 14h300v52H920q-60-20-120-20H588q-22 0-22-23t22-23Z" fill="url(#h)"/><path d="M600 356h215q50 0 110 14h290" fill="none" stroke="#fff3e6" stroke-width="6" stroke-linecap="round"/></g>
-</svg></div>
-</div></header>
-
-<main id="home">
-<section class="band" id="huong-dan"><div class="in"><h2 data-u="pick">Chọn điều trị của bạn</h2>
-<div class="chips" id="chips"></div><p id="none" role="status" hidden data-u="none">Chưa có hướng dẫn khớp với từ này. Thử từ ngắn hơn, hoặc hỏi trực tiếp phòng khám.</p><ul class="list" id="list"></ul></div></section>
-
-<section class="band soft" id="khan-cap"><div class="in"><h2 data-u="sos">Xử trí ngay khi có sự cố</h2>
-<div class="sos" id="sos"></div>
-<div class="call"><h3 data-u="er">Gọi 115 hoặc đến cấp cứu ngay</h3><p data-u="erp">Khi khó thở, khó nuốt, sưng lan xuống cổ hoặc lên mắt, chảy máu ồ ạt không cầm, hay chấn thương đầu mặt kèm ngất hoặc nôn. Đừng chờ lịch hẹn nha khoa.</p></div></div></section>
-
-<section class="band" id="hang-ngay"><div class="in"><h2 data-u="daily">Hai phút, hai lần mỗi ngày</h2>
-<div class="day"><ul id="day" style="padding-left:20px"></ul>
-<div class="timer"><h3 data-u="timer">Đồng hồ chải răng</h3><output id="clock">2:00</output><p id="zone" role="status">Bắt đầu ở hàm trên bên phải</p><div class="quad" id="quad"></div><button id="go">Bắt đầu chải</button></div></div></div></section>
-
-<section class="band soft" id="hoi-dap"><div class="in"><h2 data-u="faq">Câu hỏi thường gặp</h2><div id="faq" style="margin-top:16px"></div></div></section>
-</main>
-
-<main class="band" id="topic" hidden><div class="in" id="body"></div></main>
-
-<footer class="band"><div class="in"><div id="cbox"><h2 style="font-size:24px" data-u="contact">Liên hệ phòng khám</h2><dl id="contact"></dl></div>
-<div><h2 style="font-size:24px" data-u="note">Lưu ý khi đọc</h2><p style="margin-top:12px" data-u="notep">Đây là thông tin chung, không thay cho khám và chỉ định trực tiếp. Nếu bác sĩ đã dặn bạn khác với trang này, hãy theo lời bác sĩ. Chỉ dùng thuốc theo toa của mình, và báo trước nếu bạn có bệnh nền, dị ứng, đang mang thai hoặc uống thuốc chống đông.</p></div></div></footer>
-
+</svg>
+</div></main>
 <script>
 {
-// ===== ĐIỀN THÔNG TIN PHÒNG KHÁM Ở ĐÂY =====
-const CONTACT=[ // [tiếng Việt, English, nội dung]. Dòng để trống sẽ không hiện trên trang.
- ['Phòng khám','Clinic',''],
- ['Bác sĩ','Dentist',''],
- ['Điện thoại','Phone',''],
- ['Địa chỉ','Address',''],
- ['Giờ làm việc','Opening hours','']];
-
-// ===== NỘI DUNG: thêm hoặc sửa chủ đề ở đây =====
-const T_VI=[
-{id:'nho-rang',g:'Phẫu thuật',n:'Sau nhổ răng, răng khôn',s:'Giữ cục máu đông, giảm sưng và ăn uống những ngày đầu.',k:'tiểu phẫu chảy máu sưng đau',
- t:[['30 đến 45 phút đầu','Cắn chặt gạc liên tục, không nhai gạc. Nước bọt lẫn chút máu hồng là bình thường.'],['24 giờ đầu','Không súc miệng, không khạc nhổ. Chườm lạnh ngoài má 15 đến 20 phút, nghỉ rồi lặp lại. Kê đầu cao khi ngủ.'],['Ngày 2 đến 3','Sưng thường nhiều nhất lúc này rồi giảm dần. Bắt đầu súc nhẹ nước muối loãng ấm sau ăn.'],['Ngày 7 đến 10','Tái khám, cắt chỉ nếu bác sĩ dùng chỉ không tiêu.']],
- d:['Ăn mềm, nguội, nhai bên đối diện','Chải răng bình thường, tránh vùng vừa nhổ','Uống thuốc đúng toa và đủ liều'],
- x:['Hút thuốc, uống rượu bia, ít nhất 72 giờ','Dùng ống hút trong những ngày đầu','Vận động nặng 2 đến 3 ngày đầu','Chạm lưỡi, tay hoặc tăm vào ổ răng'],
- c:['Máu vẫn chảy nhiều sau khi cắn gạc chặt 30 phút hai lần','Đau tăng lên từ ngày 3 đến 5, kèm mùi hôi','Sốt, chảy mủ, hoặc sưng tăng sau ngày thứ 3','Tê môi hay lưỡi kéo dài sang hôm sau']},
-{id:'implant',g:'Phẫu thuật',n:'Sau cấy implant',s:'Bảo vệ vết thương và trụ trong thời gian lành xương.',k:'trồng răng trụ ghép xương',
- t:[['24 giờ đầu','Cắn gạc theo hướng dẫn, chườm lạnh ngoài má, không súc miệng.'],['Ngày 2 đến 3','Sưng và bầm có thể rõ nhất, sau đó giảm.'],['Ngày 7 đến 14','Tái khám kiểm tra vết thương và cắt chỉ.'],['Khoảng 3 đến 6 tháng','Xương lành quanh trụ. Thời điểm gắn răng tùy từng ca.']],
- d:['Ăn mềm và nhai bên đối diện','Súc miệng bằng dung dịch bác sĩ chỉ định','Làm sạch quanh implant suốt đời như răng thật'],
- x:['Hút thuốc: làm tăng nguy cơ thất bại','Nhai trực tiếp lên vùng vừa cấy','Tự tháo hoặc chỉnh răng tạm'],
- c:['Trụ, nắp lành thương hoặc răng tạm bị lung lay','Đau, sưng tăng sau ngày thứ 3, có mủ hoặc sốt','Tê môi, cằm kéo dài sang hôm sau']},
-{id:'tram-rang',g:'Phục hồi',n:'Sau trám răng',s:'Hết tê, ê buốt nhẹ và cảm giác cộm.',k:'sâu răng composite ê buốt',
- t:[['Khi còn tê','Thường 2 đến 4 giờ. Chưa nhai để không cắn vào môi, má.'],['Vài ngày đầu','Có thể ê nhẹ với đồ nóng, lạnh hoặc khi cắn.'],['Trong 2 tuần','Ê buốt thường giảm dần. Nếu không giảm, cần kiểm tra lại.']],
- d:['Ăn được sau khi hết tê nếu là trám composite','Chải răng và dùng chỉ như bình thường','Báo ngay nếu cắn thấy cộm: chỉnh khớp cắn rất nhanh'],
- x:['Cắn đá, xương hoặc vật cứng','Uống đồ rất nóng khi còn tê'],
- c:['Đau tự phát, đau nhiều về đêm','Đau nhói khi cắn không giảm','Miếng trám vỡ hoặc rơi']},
-{id:'chua-tuy',g:'Phục hồi',n:'Trong và sau chữa tủy',s:'Đau sau hẹn, miếng trám tạm và lý do cần bọc răng.',k:'nội nha lấy tủy đau răng',
- t:[['Khi còn tê','Chưa nhai. Đồ uống chỉ nên ấm hoặc nguội.'],['2 đến 3 ngày đầu','Ê hoặc đau khi cắn là thường gặp, giảm dần theo ngày.'],['Giữa các lần hẹn','Giữ miếng trám tạm. Mòn chút ít không sao, rơi hẳn thì cần gọi.'],['Sau khi hoàn tất','Phục hồi vĩnh viễn đúng hẹn. Răng hàm thường cần mão để tránh nứt vỡ.']],
- d:['Nhai bên đối diện đến khi phục hồi xong','Đến đủ các lần hẹn dù đã hết đau','Chải răng và làm sạch kẽ bình thường'],
- x:['Bỏ dở điều trị','Nhai đồ cứng hoặc dai trên răng đang chữa'],
- c:['Sưng nướu, má hoặc sốt','Đau dữ dội, thuốc trong toa không đỡ','Miếng trám tạm rơi, răng nứt vỡ']},
-{id:'rang-su',g:'Phục hồi',n:'Mão sứ, cầu răng, veneer',s:'Giữ răng tạm và chăm răng sứ được lâu.',k:'bọc sứ dán sứ răng tạm',
- t:[['Khi mang răng tạm','Tránh đồ dính và cứng. Rút chỉ nha khoa ngang ra, không giật lên.'],['24 giờ sau gắn','Ăn mềm, tránh đồ dính.'],['1 đến 2 tuần','Quen dần với khớp cắn. Cộm kéo dài cần được chỉnh.'],['Lâu dài','Khám định kỳ để kiểm tra bờ sứ và nướu.']],
- d:['Làm sạch kỹ viền nướu và kẽ răng','Dùng chỉ luồn hoặc bàn chải kẽ dưới cầu răng','Mang máng bảo vệ nếu có nghiến răng'],
- x:['Cắn móng tay, bút, đá, mở nắp chai','Tự gắn lại bằng keo dán gia dụng'],
- c:['Răng tạm hoặc răng sứ lung lay, rơi, mẻ','Cắn thấy cộm sau vài ngày','Nướu quanh răng sứ sưng, chảy máu kéo dài']},
-{id:'khay-trong',g:'Chỉnh nha',n:'Niềng bằng khay trong',s:'Thời gian đeo, vệ sinh khay và khi mất khay.',k:'invisalign aligner attachment thun',
- t:[['Mỗi ngày','Đeo 20 đến 22 giờ. Chỉ tháo khi ăn, uống đồ có màu hoặc ngọt, và chải răng.'],['2 đến 3 ngày đầu khay mới','Căng tức là bình thường. Đổi khay vào buổi tối thường dễ chịu hơn.'],['Khi đổi khay','Theo đúng lịch bác sĩ giao. Giữ lại khay vừa dùng xong.'],['Sau khi kết thúc','Đeo hàm duy trì theo chỉ định, vì răng có xu hướng chạy lại.']],
- d:['Cắn chewies để khay ôm sát răng','Chải răng trước khi đeo lại','Rửa khay bằng nước mát và bàn chải mềm','Cất khay trong hộp mỗi khi tháo'],
- x:['Rửa khay bằng nước nóng','Gói khay trong khăn giấy: rất dễ vứt nhầm','Tự nhảy khay để làm nhanh hơn'],
- c:['Mất hoặc gãy khay: hỏi trước khi đổi sang khay khác','Khay hở rõ dù đã đeo đủ giờ','Nút gắn trên răng bị rơi']},
-{id:'mac-cai',g:'Chỉnh nha',n:'Niềng bằng mắc cài',s:'Ăn uống, chải răng và xử lý dây chọc má.',k:'niềng dây cung sáp thun',
- t:[['3 đến 5 ngày đầu','Răng ê, môi má cọ xát. Ăn mềm và dùng sáp chỉnh nha.'],['Sau mỗi bữa ăn','Chải quanh mắc cài, thêm bàn chải kẽ dưới dây.'],['Khoảng 4 đến 8 tuần','Tái khám theo lịch hẹn. Trễ hẹn làm kéo dài điều trị.'],['Sau khi tháo','Đeo hàm duy trì theo chỉ định.']],
- d:['Cắt nhỏ trái cây và thịt trước khi ăn','Đeo thun đúng số giờ được dặn','Giữ lại mắc cài bị rơi và mang theo khi đến'],
- x:['Đá viên, hạt cứng, kẹo dẻo, kẹo cao su','Tự cắt hoặc bẻ dây'],
- c:['Mắc cài bung, dây tuột','Dây chọc gây loét dù đã dùng sáp','Nướu sưng nhiều, chảy máu kéo dài']},
-{id:'cao-voi',g:'Nướu, thẩm mỹ',n:'Sau cạo vôi, chữa nha chu',s:'Ê buốt, chảy máu nướu và cách giữ nướu khỏe.',k:'lấy cao răng viêm nướu chảy máu',
- t:[['24 giờ đầu','Nướu có thể rớm máu và ê. Tránh đồ quá nóng, quá cay.'],['Vài ngày sau','Ê buốt giảm dần. Kẽ răng có thể trông thưa hơn vì vôi đã hết và nướu bớt sưng.'],['3 đến 12 tháng','Trở lại theo mức nguy cơ. Người có bệnh nha chu thường cần sớm hơn.']],
- d:['Tiếp tục chải nhẹ dù nướu rớm máu','Dùng kem chống ê buốt nếu cần','Làm sạch kẽ răng mỗi ngày'],
- x:['Hút thuốc: làm bệnh nha chu nặng hơn','Ngừng chải vùng nướu chảy máu'],
- c:['Chảy máu không cầm','Sưng, có mủ hoặc sốt','Răng lung lay nhiều hơn']},
-{id:'tay-trang',g:'Nướu, thẩm mỹ',n:'Sau tẩy trắng răng',s:'Giảm ê buốt và giữ màu trong 48 giờ đầu.',k:'làm trắng cà phê ê buốt',
- t:[['24 đến 48 giờ đầu','Răng dễ ê và dễ bám màu nhất. Ưu tiên thực phẩm sáng màu.'],['Vài ngày sau','Ê buốt thường tự hết. Màu răng ổn định dần.'],['Lâu dài','Màu xuống dần theo thói quen ăn uống. Hỏi bác sĩ trước khi tẩy nhắc lại.']],
- d:['Dùng kem chống ê buốt','Uống nước lọc sau khi dùng đồ có màu'],
- x:['Cà phê, trà, rượu vang đỏ, nghệ, nước tương','Hút thuốc','Tự tăng thời gian hoặc lượng thuốc tẩy tại nhà'],
- c:['Ê buốt nhiều không giảm sau vài ngày','Nướu bỏng rát, trắng bệch kéo dài']},
-{id:'rang-tre-em',g:'Trẻ em',n:'Chăm răng cho bé',s:'Lượng kem theo tuổi, bé bị tê và răng sữa sâu.',k:'trẻ con fluoride răng sữa bé',
- t:[['Từ chiếc răng đầu tiên','Chải 2 lần mỗi ngày, kem fluoride cỡ hạt gạo. Khám lần đầu trước 1 tuổi.'],['3 đến 6 tuổi','Kem cỡ hạt đậu. Nhắc bé nhổ bọt, không nuốt.'],['Đến khoảng 7 hoặc 8 tuổi','Ba mẹ chải giúp hoặc chải lại, vì tay bé chưa đủ khéo.'],['Khoảng 6 tuổi','Răng hàm vĩnh viễn đầu tiên mọc sau răng sữa. Hỏi bác sĩ về trám bít hố rãnh.']],
- d:['Trông bé đến khi hết tê để bé không cắn môi','Dùng chỉ nha khoa khi hai răng đã sát nhau','Kể chuyện đi khám bằng lời nhẹ nhàng'],
- x:['Ngậm bình sữa khi ngủ','Dọa bé bằng chuyện nhổ răng, chích thuốc','Bỏ qua răng sữa sâu vì nghĩ sẽ thay'],
- c:['Bé đau, sưng hoặc có mụn mủ trên nướu','Răng đổi màu sau khi té','Môi hoặc má sưng loét sau khi gây tê']}];
-
-const SOS_VI=[['Răng vĩnh viễn rơi ra ngoài',['Cầm phần thân răng, không chạm chân răng.','Nếu bẩn, rửa nhanh bằng sữa hoặc nước muối sinh lý, không chà.','Nếu người bị nạn tỉnh táo, đặt răng lại vào ổ và cắn nhẹ khăn. Không làm được thì ngâm răng trong sữa.','Đến nha sĩ ngay, tốt nhất trong 30 phút.','Răng sữa thì không cắm lại, nhưng vẫn cần đưa bé đi khám.']],
-['Chảy máu sau nhổ răng',['Ngồi thẳng, lau sạch máu trong miệng.','Gấp gạc sạch, đặt đúng ổ răng, cắn chặt 30 phút không mở ra xem.','Lặp lại một lần. Nếu vẫn chảy nhiều, gọi ngay.']],
-['Răng gãy hoặc mẻ',['Tìm mảnh vỡ và giữ trong sữa hoặc nước muối sinh lý.','Súc nhẹ, chườm lạnh ngoài má nếu sưng.','Đi khám trong ngày, nhất là khi thấy điểm đỏ ở chỗ gãy.']],
-['Đau răng dữ dội',['Súc nước ấm, dùng chỉ lấy thức ăn kẹt ra.','Chườm lạnh ngoài má. Không đặt thuốc giảm đau lên nướu vì gây bỏng.','Gọi đặt hẹn sớm. Hết đau không có nghĩa là hết bệnh.']],
-['Răng sứ hoặc răng tạm rơi',['Giữ lại răng, rửa sạch và cất trong hộp.','Tránh nhai bên đó. Không dùng keo dán gia dụng.','Gọi hẹn gắn lại trong vài ngày để răng không xô lệch.']],
-['Dây niềng chọc vào má',['Lau khô đầu dây, phủ một viên sáp chỉnh nha.','Có thể đẩy nhẹ dây bằng đầu tăm bông sạch.','Gọi phòng khám để được cắt hoặc chỉnh dây.']]];
-
-const FAQ_VI=[['Chảy máu khi chải răng có nên ngừng chải?','Không. Chảy máu thường là dấu hiệu viêm nướu do mảng bám. Chải nhẹ và làm sạch kẽ đều đặn thường giúp giảm. Nếu còn chảy sau 1 đến 2 tuần, hãy đi khám.'],
-['Cạo vôi có làm mòn men răng?','Cạo vôi đúng kỹ thuật không làm mòn men đáng kể. Cảm giác ê là do vùng răng trước đó bị vôi che nay lộ ra.'],
-['Mang thai có chữa răng được không?','Được, và nên khám sớm. Ba tháng giữa thường thuận tiện nhất, còn đau hay nhiễm trùng cần xử lý ở bất kỳ giai đoạn nào. Hãy báo tuổi thai và các thuốc đang dùng.'],
-['Đang uống thuốc chống đông có nhổ răng được không?','Hãy báo trước cho nha sĩ. Đừng tự ngừng thuốc: việc này cần nha sĩ và bác sĩ điều trị cùng quyết định.'],
-['Chụp phim răng có nhiều tia không?','Liều của phim răng thông thường rất thấp. Bác sĩ chỉ chụp khi cần cho chẩn đoán. Hãy báo nếu bạn đang hoặc có thể đang mang thai.'],
-['Đi khám lần đầu cần mang gì?','Danh sách thuốc đang uống, thông tin dị ứng và bệnh nền, phim răng cũ nếu có, và hàm giả hoặc khay đang dùng.']];
-
-// ===== ENGLISH CONTENT: same ids and order as the Vietnamese above =====
-const T_EN=[
-{id:'nho-rang',g:'Surgery',n:'After a tooth or wisdom tooth extraction',s:'Protect the blood clot, limit swelling and eat well in the first days.',k:'removal bleeding swelling pain',
- t:[['First 30 to 45 minutes','Bite firmly on the gauze without chewing it. Pink-tinged saliva is normal.'],['First 24 hours','Do not rinse or spit. Hold a cold pack on your cheek for 15 to 20 minutes, rest, then repeat. Sleep with your head raised.'],['Days 2 to 3','Swelling usually peaks now, then eases. Start gentle rinses with warm, mild salt water after meals.'],['Days 7 to 10','Check-up, and stitch removal if yours do not dissolve.']],
- d:['Eat soft, cool food and chew on the other side','Brush as usual, avoiding the extraction site','Take your medicine exactly as prescribed'],
- x:['Smoking and alcohol for at least 72 hours','Drinking through a straw in the first days','Hard exercise for the first 2 to 3 days','Touching the socket with your tongue, fingers or a toothpick'],
- c:['Heavy bleeding continues after two rounds of firm biting on gauze, 30 minutes each','Pain gets worse from day 3 to 5, with a bad smell','Fever, pus, or swelling that grows after day 3','Numbness of the lip or tongue lasting into the next day']},
-{id:'implant',g:'Surgery',n:'After implant placement',s:'Protect the wound and the implant while the bone heals.',k:'bone graft missing tooth',
- t:[['First 24 hours','Bite on the gauze as instructed, use a cold pack on your cheek, and do not rinse.'],['Days 2 to 3','Swelling and bruising may be at their most visible, then fade.'],['Days 7 to 14','Wound check and stitch removal.'],['About 3 to 6 months','Bone heals around the implant. When the tooth is fitted depends on your case.']],
- d:['Eat soft food and chew on the other side','Rinse with the solution your dentist prescribed','Clean around the implant for life, as you would a natural tooth'],
- x:['Smoking: it raises the risk of failure','Chewing directly on the implant site','Removing or adjusting a temporary tooth yourself'],
- c:['The implant, healing cap or temporary tooth feels loose','Pain or swelling grows after day 3, or there is pus or fever','Numbness of the lip or chin lasting into the next day']},
-{id:'tram-rang',g:'Restorations',n:'After a filling',s:'Numbness, mild sensitivity and a bite that feels high.',k:'cavity decay composite sensitive',
- t:[['While you are numb','Usually 2 to 4 hours. Wait before chewing so you do not bite your lip or cheek.'],['First few days','Mild sensitivity to hot, cold or biting is possible.'],['Within 2 weeks','Sensitivity usually fades. If it does not, have it checked.']],
- d:['Eat once the numbness is gone, if your filling is composite','Brush and floss as usual','Tell us if your bite feels high: adjusting it is quick'],
- x:['Biting ice, bones or other hard objects','Very hot drinks while you are numb'],
- c:['Pain that starts on its own or is worse at night','Sharp pain on biting that does not ease','The filling breaks or falls out']},
-{id:'chua-tuy',g:'Restorations',n:'During and after root canal treatment',s:'Soreness between visits, temporary fillings and why a crown may be needed.',k:'endodontic nerve toothache',
- t:[['While you are numb','Do not chew. Keep drinks lukewarm or cool.'],['First 2 to 3 days','Soreness or pain on biting is common and eases day by day.'],['Between visits','Protect the temporary filling. Slight wear is fine. Call us if it falls out.'],['After treatment','Have the permanent restoration done on time. Back teeth often need a crown to prevent cracking.']],
- d:['Chew on the other side until the tooth is restored','Keep every appointment, even once the pain is gone','Brush and clean between teeth as usual'],
- x:['Stopping treatment halfway','Hard or chewy food on the treated tooth'],
- c:['Swollen gum or cheek, or fever','Severe pain that your prescribed medicine does not relieve','The temporary filling falls out or the tooth cracks']},
-{id:'rang-su',g:'Restorations',n:'Crowns, bridges and veneers',s:'Look after a temporary tooth and make your ceramic last.',k:'porcelain ceramic temporary',
- t:[['While wearing a temporary','Avoid sticky and hard food. Slide floss out sideways instead of pulling it up.'],['24 hours after fitting','Eat soft food and avoid anything sticky.'],['1 to 2 weeks','You get used to the new bite. If it still feels high, it needs adjusting.'],['Long term','Regular check-ups of the ceramic edges and gums.']],
- d:['Clean carefully along the gumline and between teeth','Use floss threaders or interdental brushes under a bridge','Wear a night guard if you grind your teeth'],
- x:['Biting nails, pens or ice, or opening bottles with your teeth','Gluing it back with household glue'],
- c:['A temporary or ceramic tooth is loose, chipped or has come off','Your bite still feels high after a few days','Gums around it stay swollen or keep bleeding']},
-{id:'khay-trong',g:'Orthodontics',n:'Clear aligners',s:'Wear time, cleaning, and what to do if you lose one.',k:'invisalign tray attachment elastics braces',
- t:[['Every day','Wear them 20 to 22 hours. Remove them only to eat, to have coloured or sweet drinks, and to brush.'],['First 2 to 3 days of a new aligner','Tightness is normal. Changing in the evening is often more comfortable.'],['When changing aligners','Follow the schedule your dentist gave you. Keep the set you just finished.'],['After treatment','Wear your retainers as instructed, because teeth tend to move back.']],
- d:['Bite on chewies so the aligners fit snugly','Brush before putting them back in','Clean them with cool water and a soft brush','Put them in their case whenever they are out'],
- x:['Cleaning aligners with hot water','Wrapping them in a napkin: they get thrown away','Skipping ahead to finish faster'],
- c:['An aligner is lost or broken: ask before moving to another one','There is a clear gap even though you wear them long enough','An attachment comes off a tooth']},
-{id:'mac-cai',g:'Orthodontics',n:'Braces',s:'Eating, brushing and handling a wire that pokes.',k:'bracket wire wax elastics',
- t:[['First 3 to 5 days','Teeth ache, and lips and cheeks may rub. Eat soft food and use orthodontic wax.'],['After every meal','Brush around the brackets, and use an interdental brush under the wire.'],['About every 4 to 8 weeks','Come to your scheduled visits. Missed visits make treatment longer.'],['After removal','Wear your retainers as instructed.']],
- d:['Cut fruit and meat into small pieces','Wear your elastics for the hours you were told','Keep any bracket that comes off and bring it with you'],
- x:['Ice cubes, hard nuts, sticky sweets and chewing gum','Cutting or bending the wire yourself'],
- c:['A bracket comes off or a wire slips out','A wire causes a sore even with wax','Gums are very swollen or keep bleeding']},
-{id:'cao-voi',g:'Gums and whitening',n:'After scaling or gum treatment',s:'Sensitivity, bleeding gums and keeping them healthy.',k:'cleaning tartar gingivitis periodontal',
- t:[['First 24 hours','Gums may bleed slightly and feel sore. Avoid very hot or spicy food.'],['Next few days','Sensitivity fades. Gaps may look wider because tartar is gone and swelling has eased.'],['3 to 12 months','Return according to your risk. People with gum disease usually need to come sooner.']],
- d:['Keep brushing gently even if gums bleed a little','Use toothpaste for sensitive teeth if needed','Clean between your teeth every day'],
- x:['Smoking: it makes gum disease worse','Skipping the areas that bleed'],
- c:['Bleeding that does not stop','Swelling, pus or fever','Teeth becoming looser']},
-{id:'tay-trang',g:'Gums and whitening',n:'After teeth whitening',s:'Ease sensitivity and protect the shade for the first 48 hours.',k:'bleaching coffee stain sensitive',
- t:[['First 24 to 48 hours','Teeth are most sensitive and stain most easily. Choose light-coloured food.'],['Next few days','Sensitivity usually goes away on its own. The shade settles.'],['Long term','The shade fades slowly with your eating habits. Ask your dentist before whitening again.']],
- d:['Use toothpaste for sensitive teeth','Drink water after anything coloured'],
- x:['Coffee, tea, red wine, turmeric and soy sauce','Smoking','Using home whitening gel for longer, or in larger amounts, than advised'],
- c:['Strong sensitivity that does not ease after a few days','Gums that stay sore, burnt or white']},
-{id:'rang-tre-em',g:'Children',n:'Caring for your child’s teeth',s:'Toothpaste by age, numb lips and decay in baby teeth.',k:'kids baby toddler fluoride milk teeth',
- t:[['From the first tooth','Brush twice a day with a rice-grain smear of fluoride toothpaste. First dental visit before age 1.'],['Ages 3 to 6','Use a pea-sized amount. Remind your child to spit, not swallow.'],['Until about age 7 or 8','Brush for your child or go over it again, as small hands are not skilled enough yet.'],['Around age 6','The first permanent molars come in behind the baby teeth. Ask about fissure sealants.']],
- d:['Watch your child until the numbness is gone, so they do not bite their lip','Floss once two teeth touch','Talk about dental visits in calm, friendly words'],
- x:['Falling asleep with a bottle of milk','Using extractions or injections as a threat','Ignoring decayed baby teeth because they will fall out'],
- c:['Pain, swelling or a pimple on the gum','A tooth changes colour after a fall','Lip or cheek is swollen or sore after an injection']}];
-const SOS_EN=[['A permanent tooth is knocked out',['Hold it by the crown. Do not touch the root.','If dirty, rinse it briefly in milk or saline. Do not scrub.','If the person is alert, place it back in the socket and bite gently on a cloth. If you cannot, keep it in milk.','See a dentist at once, ideally within 30 minutes.','Never put a baby tooth back in, but still have your child seen.']],
-['Bleeding after an extraction',['Sit upright and wipe the blood from your mouth.','Fold clean gauze, place it right on the socket and bite firmly for 30 minutes without looking.','Repeat once. If it still bleeds heavily, call right away.']],
-['Broken or chipped tooth',['Find the piece and keep it in milk or saline.','Rinse gently, and use a cold pack on your cheek if it swells.','See a dentist the same day, especially if you see a red spot in the break.']],
-['Severe toothache',['Rinse with warm water and floss out any trapped food.','Use a cold pack on your cheek. Never put painkillers on the gum, as they burn it.','Book an early visit. Pain going away does not mean the problem is gone.']],
-['Crown or temporary came off',['Keep it, rinse it and store it in a box.','Avoid chewing on that side. Do not use household glue.','Have it refitted within a few days so the teeth do not shift.']],
-['A brace wire is poking you',['Dry the end of the wire and cover it with orthodontic wax.','You can nudge the wire gently with a clean cotton bud.','Call the clinic to have it trimmed or adjusted.']]];
-const FAQ_EN=[['My gums bleed when I brush. Should I stop?','No. Bleeding is usually a sign of gum inflammation caused by plaque. Gentle brushing and daily cleaning between teeth usually help. If it still bleeds after 1 to 2 weeks, see a dentist.'],
-['Does scaling wear away enamel?','Done properly, scaling does not cause meaningful enamel loss. Teeth feel sensitive because areas once covered by tartar are now exposed.'],
-['Can I have dental treatment while pregnant?','Yes, and it is best to be seen early. The second trimester is usually the most comfortable time, but pain or infection needs care at any stage. Tell us how many weeks you are and what medicine you take.'],
-['I take blood thinners. Can I have a tooth out?','Tell your dentist beforehand. Do not stop the medicine yourself: your dentist and your doctor need to decide together.'],
-['Do dental X-rays use a lot of radiation?','The dose of a routine dental X-ray is very low, and X-rays are taken only when needed for diagnosis. Tell us if you are or may be pregnant.'],
-['What should I bring to my first visit?','A list of your medicines, your allergies and medical conditions, any earlier dental X-rays, and any dentures or aligners you use.']];
-
-const UI={
-vi:{nav1:'Hướng dẫn',nav2:'Khẩn cấp',nav3:'Hằng ngày',nav4:'Hỏi đáp',h1:'Chăm sóc răng miệng sau khi rời ghế nha khoa',lead:'Việc cần làm, việc nên tránh và dấu hiệu phải gọi bác sĩ, theo từng điều trị.',ask:'Bạn vừa làm gì, hoặc đang bị gì?',ph:'Ví dụ: nhổ răng, ê buốt, khay',pick:'Chọn điều trị của bạn',none:'Chưa có hướng dẫn khớp với từ này. Thử từ ngắn hơn, hoặc hỏi trực tiếp phòng khám.',sos:'Xử trí ngay khi có sự cố',er:'Gọi 115 hoặc đến cấp cứu ngay',erp:'Khi khó thở, khó nuốt, sưng lan xuống cổ hoặc lên mắt, chảy máu ồ ạt không cầm, hay chấn thương đầu mặt kèm ngất hoặc nôn. Đừng chờ lịch hẹn nha khoa.',daily:'Hai phút, hai lần mỗi ngày',timer:'Đồng hồ chải răng',faq:'Câu hỏi thường gặp',contact:'Liên hệ phòng khám',note:'Lưu ý khi đọc',notep:'Đây là thông tin chung, không thay cho khám và chỉ định trực tiếp. Nếu bác sĩ đã dặn bạn khác với trang này, hãy theo lời bác sĩ. Chỉ dùng thuốc theo toa của mình, và báo trước nếu bạn có bệnh nền, dị ứng, đang mang thai hoặc uống thuốc chống đông.',
- all:'Tất cả',back:'Tất cả hướng dẫn',copy:'Sao chép để gửi tin nhắn',ok:'Đã sao chép',bad:'Không sao chép được, hãy bôi đen để chép',do:'Nên làm',dont:'Nên tránh',call:'Gọi phòng khám khi',er2:'Khó thở, khó nuốt hoặc sưng lan nhanh: gọi 115.',go:'Bắt đầu chải',pause:'Tạm dừng',resume:'Tiếp tục',again:'Chải lại',z0:'Bắt đầu ở hàm trên bên phải',done:'Xong rồi! Nhớ làm sạch kẽ răng nhé',Z:['Hàm trên bên phải','Hàm trên bên trái','Hàm dưới bên trái','Hàm dưới bên phải'],
- day:[['Chải sát viền nướu','Bàn chải lông mềm, nghiêng khoảng 45 độ, rung nhẹ từng nhóm răng. Chải mạnh dễ mòn cổ răng và tụt nướu.'],['Dùng kem có fluoride','Chải xong nhổ bọt, không cần súc lại nhiều nước để fluoride còn trên răng.'],['Làm sạch kẽ răng mỗi tối','Chỉ nha khoa cho kẽ khít, bàn chải kẽ cho kẽ rộng, cầu răng và mắc cài.'],['Giảm số lần ăn ngọt','Ăn vặt lắt nhắt hại răng hơn ăn gọn trong bữa. Giữa bữa chỉ nên uống nước lọc.'],['Khám định kỳ','Thường 6 tháng một lần. Người có bệnh nha chu hoặc dễ sâu răng có thể cần sớm hơn.']]},
-en:{nav1:'Guides',nav2:'Emergency',nav3:'Daily care',nav4:'Questions',h1:'Caring for your teeth after you leave the dental chair',lead:'What to do, what to avoid and when to call your dentist, for each treatment.',ask:'What did you have done, or what is bothering you?',ph:'Try: extraction, sensitive, aligner',pick:'Choose your treatment',none:'No guide matches that word. Try a shorter one, or ask the clinic directly.',sos:'What to do right away in an emergency',er:'Call 115 (ambulance in Vietnam) or go to hospital now',erp:'If you have trouble breathing or swallowing, swelling that spreads to the neck or eye, heavy bleeding that will not stop, or a head or face injury with fainting or vomiting. Do not wait for a dental appointment.',daily:'Two minutes, twice a day',timer:'Brushing timer',faq:'Common questions',contact:'Contact the clinic',note:'Please note',notep:'This is general information and does not replace an examination or your dentist’s advice. If your dentist told you something different, follow your dentist. Take only medicine prescribed for you, and tell us beforehand about medical conditions, allergies, pregnancy or blood thinners.',
- all:'All',back:'All guides',copy:'Copy to send as a message',ok:'Copied',bad:'Could not copy. Select the text instead',do:'Do',dont:'Avoid',call:'Call the clinic if',er2:'Trouble breathing or swallowing, or fast-spreading swelling: call 115 in Vietnam.',go:'Start brushing',pause:'Pause',resume:'Resume',again:'Brush again',z0:'Start at the upper right',done:'Done! Now clean between your teeth',Z:['Upper right','Upper left','Lower left','Lower right'],
- day:[['Brush along the gumline','Use a soft brush at about 45 degrees with small, gentle movements. Scrubbing hard wears the tooth neck and makes gums recede.'],['Use fluoride toothpaste','Spit out the foam, but skip the heavy rinsing so the fluoride stays on your teeth.'],['Clean between teeth every night','Floss for tight gaps, interdental brushes for wider gaps, bridges and braces.'],['Have sugar less often','Constant snacking harms teeth more than eating at mealtimes. Between meals, stick to water.'],['Have regular check-ups','Usually every 6 months. People with gum disease or frequent decay may need to come sooner.']]}};
-
-const $=i=>document.getElementById(i),ul=a=>a.map(x=>`<li>${x}</li>`).join(''),home=$('home'),view=$('topic');
-const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
-let lang='vi',T,U,cat=0,cur=null;
-// Hình răng
+const $=i=>document.getElementById(i);
 let teeth='',xL=600,xR=600;
 [[112,175],[96,160],[92,166],[82,145],[78,125],[70,105]].forEach(([w,h],i)=>{const y=170+i*7,p=x=>`<path d="M${x+4} ${y+16}Q${x+w/2} ${y-22} ${x+w-4} ${y+16}L${x+w-3} ${y+h-22}Q${x+w-6} ${y+h} ${x+w-28} ${y+h}H${x+28}Q${x+6} ${y+h} ${x+3} ${y+h-22}Z" fill="url(#t)" stroke="#ddd2c8" stroke-width="3"/>`;xL-=w;teeth+=p(xL)+p(xR);xR+=w});
 $('teeth').innerHTML=teeth;
-
-const draw=()=>{const G=[U.all,...new Set(T.map(t=>t.g))],w=fold($('q').value).split(/\s+/).filter(Boolean);
- // Tìm trong cả hai ngôn ngữ
- const r=T.filter((t,i)=>(!cat||t.g===G[cat])&&w.every(x=>fold([T_VI[i],T_EN[i]].map(t=>[t.n,t.s,t.k,t.g,...t.c].join(' ')).join(' ')).includes(x)));
- $('chips').innerHTML=G.map((g,i)=>`<button data-g="${i}" aria-pressed="${i===cat}">${g}</button>`).join('');
- $('list').innerHTML=r.map(t=>`<li><a href="#${t.id}"><h3>${t.n}</h3>${t.s}</a></li>`).join('');$('none').hidden=r.length>0};
-$('chips').onclick=e=>{const g=e.target.dataset.g;if(g){cat=+g;draw();$('chips').children[cat].focus()}};
-$('q').oninput=()=>{cat=0;draw()};
-$('q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('huong-dan').scrollIntoView()}};
-
-const text=t=>[t.n.toUpperCase(),'',...t.t.map(([a,b])=>`${a}: ${b}`),'',U.do.toUpperCase(),...t.d.map(x=>'- '+x),'',U.dont.toUpperCase(),...t.x.map(x=>'- '+x),'',U.call.toUpperCase(),...t.c.map(x=>'- '+x),'',U.er2,...(CONTACT[2][2]?[CONTACT[2][lang==='vi'?0:1]+': '+CONTACT[2][2]]:[])].join('\n');
-const show=()=>{cur=T.find(t=>t.id===location.hash.slice(1));home.hidden=$('top').hidden=!!cur;view.hidden=!cur;if(!cur)return;
- const t=cur;$('body').innerHTML=`<a class="back" href="#huong-dan">${U.back}</a><h1>${t.n}</h1><p class="lead">${t.s}</p><div class="head"><button id="copy">${U.copy}</button><span id="ok" role="status"></span></div><ol class="time" style="margin-top:28px">${t.t.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol><div class="two"><div><h2>${U.do}</h2><ul>${ul(t.d)}</ul></div><div><h2>${U.dont}</h2><ul>${ul(t.x)}</ul></div></div><div class="call"><h2>${U.call}</h2><ul>${ul(t.c)}</ul><p>${U.er2}</p></div>`;
- $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text(t));$('ok').textContent=U.ok}catch{$('ok').textContent=U.bad}}};
-const route=()=>{show();const h=location.hash.slice(1),e=!cur&&h&&$(h);e?e.scrollIntoView():h&&scrollTo(0,0)};
-addEventListener('hashchange',route);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();route()}});
-
-// Đồng hồ chải răng
-let end=0,left=120,id=0;
-$('quad').innerHTML='<i><b></b></i>'.repeat(4);
-const tick=()=>{if(end)left=Math.max(0,(end-Date.now())/1000);if(!left){clearInterval(id);end=0}
- const s=Math.ceil(left),d=120-left;$('clock').textContent=`${s/60|0}:${String(s%60).padStart(2,'0')}`;
- document.querySelectorAll('#quad b').forEach((b,i)=>b.style.width=Math.min(1,Math.max(0,(d-i*30)/30))*100+'%');
- const z=!left?U.done:end||d?U.Z[Math.min(3,d/30|0)]:U.z0;if($('zone').textContent!==z)$('zone').textContent=z;
- $('go').textContent=!left?U.again:end?U.pause:d?U.resume:U.go};
-$('go').onclick=()=>{if(end){tick();clearInterval(id);end=0}else{if(!left)left=120;end=Date.now()+left*1000;id=setInterval(tick,250)}tick()};
-
-// Ngôn ngữ
-const setLang=l=>{lang=l;const vi=l==='vi',C=CONTACT.filter(c=>c[2]);U=UI[l];T=vi?T_VI:T_EN;
- document.documentElement.lang=l;document.title='Patient’s Handbook';
- document.querySelectorAll('[data-u]').forEach(e=>e.textContent=U[e.dataset.u]);$('q').placeholder=U.ph;
- document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
- $('day').innerHTML=U.day.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
- $('sos').innerHTML=(vi?SOS_VI:SOS_EN).map(([h,a])=>`<div><h3>${h}</h3><ol>${ul(a)}</ol></div>`).join('');
- $('faq').innerHTML=(vi?FAQ_VI:FAQ_EN).map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
- $('cbox').hidden=!C.length;$('contact').innerHTML=C.map(c=>`<dt>${c[vi?0:1]}</dt><dd></dd>`).join('');
- C.forEach((c,i)=>$('contact').querySelectorAll('dd')[i].textContent=c[2]);draw();tick();show()};
-$('lang').onclick=e=>{const l=e.target.dataset.l;if(!l||l===lang)return;setLang(l);try{localStorage.setItem('smile-lang',lang)}catch{}};
+const UI={vi:['Nội dung đang được biên soạn','Trang sẽ sớm có thông tin dành cho bệnh nhân.'],en:['Content is being prepared','Information for patients will be here soon.']};
+const setLang=l=>{document.documentElement.lang=l;[$('title').textContent,$('sub').textContent]=UI[l];document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
+$('lang').onclick=e=>{const l=e.target.dataset.l;if(!l)return;setLang(l);try{localStorage.setItem('smile-lang',l)}catch{}};
 let first=/^vi/i.test(navigator.language)?'vi':'en';try{first=localStorage.getItem('smile-lang')||first}catch{}
-
-const hot=window.claude?.hot;hot?.snapshot(()=>({q:$('q').value,g:cat,left}));
-const start=d=>{if(d?.q)$('q').value=d.q;if(d?.g)cat=d.g;if(d?.left>0&&d.left<120)left=d.left;setLang(first==='en'?'en':'vi');route()};
-hot?.ready?hot.ready(start):start(hot?.data??{});
+setLang(first==='en'?'en':'vi');
 }
 </script>
 </body>
