@@ -27,7 +27,7 @@ button{min-height:44px;border:0;border-radius:22px;padding:8px 20px;font-weight:
 .hero :focus-visible,footer :focus-visible{outline-color:#fff}
 .hero a,footer a{color:#fff}
 .hero{padding-top:0;padding-bottom:0}
-.bar{background:#fff;padding:8px max(5vw,16px);border-bottom:2px solid var(--tan)}.bar a{color:#26384a}.bar :focus-visible{outline-color:#234c74}.bar img{display:block;width:clamp(176px,20vw,222px);height:auto}
+.bar{background:#fff;padding:8px max(5vw,16px);border-bottom:2px solid var(--tan)}.bar a{color:#26384a}.bar :focus-visible{outline-color:#234c74}.bar nav a:first-child{color:#234c74;font-size:20px;font-weight:600}
 nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 #lang{display:flex;border:1px solid var(--brand);border-radius:23px}#lang button{background:none;color:#234c74;padding:4px 14px}#lang button[aria-pressed=true]{background:var(--brand);color:#fff}
@@ -36,7 +36,7 @@ nav a:hover{text-decoration:underline}
 nav a:first-child{font-weight:800;font-size:18px;margin-right:auto}
 .top{display:grid;gap:24px;padding-top:clamp(24px,4vw,56px)}
 .top p{margin:16px 0 22px;font-size:17px}
-.top .sub{font-size:clamp(20px,2.2vw,25px);font-weight:600;line-height:1.35;margin:14px 0 0;text-wrap:balance}.top input{width:100%;max-width:480px;min-height:54px;border:0;border-radius:27px;padding:0 24px;background:#fff;color:#26384a}
+.top input{width:100%;max-width:480px;min-height:54px;border:0;border-radius:27px;padding:0 24px;background:#fff;color:#26384a}
 .top input::placeholder{color:#4b6178}
 .top label{display:block;font-weight:600;margin-bottom:8px}
 .top svg{display:block;overflow:visible;width:100%;height:auto;margin-bottom:-4px}
@@ -80,11 +80,10 @@ dl{margin:12px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px
 </style>
 </head>
 <body>
-<div class="bar"><div class="in"><nav aria-label="Chính"><a href="#trang-chu"><img src="logo.png" alt="Westcoast International Dental Clinic" width="384" height="104"></a><a href="#huong-dan" data-u="nav1">Hướng dẫn</a><a href="#khan-cap" data-u="nav2">Khẩn cấp</a><a href="#hang-ngay" data-u="nav3">Hằng ngày</a><a href="#hoi-dap" data-u="nav4">Hỏi đáp</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div></div>
+<div class="bar"><div class="in"><nav aria-label="Chính"><a href="#trang-chu">Patient’s Handbook</a><a href="#huong-dan" data-u="nav1">Hướng dẫn</a><a href="#khan-cap" data-u="nav2">Khẩn cấp</a><a href="#hang-ngay" data-u="nav3">Hằng ngày</a><a href="#hoi-dap" data-u="nav4">Hỏi đáp</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div></div>
 <header class="band hero"><div class="in">
 <div class="top" id="top"><div>
-<h1>Patient’s Handbook</h1>
-<p class="sub" data-u="h1">Chăm sóc răng miệng sau khi rời ghế nha khoa</p>
+<h1 data-u="h1">Chăm sóc răng miệng sau khi rời ghế nha khoa</h1>
 <p data-u="lead">Việc cần làm, việc nên tránh và dấu hiệu phải gọi bác sĩ, theo từng điều trị.</p>
 <label for="q" data-u="ask">Bạn vừa làm gì, hoặc đang bị gì?</label>
 <input id="q" type="search" placeholder="Ví dụ: nhổ răng, ê buốt, khay" autocomplete="off">
