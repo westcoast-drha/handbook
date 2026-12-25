@@ -5,56 +5,45 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Patient’s Handbook</title>
 <meta name="description" content="Hướng dẫn dành cho bệnh nhân. Guides for patients.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@500&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#111c28);--ink:light-dark(#26384a,#dfe6ec);--line:light-dark(#e2dcd2,#31424f);--brand:#234c74;--link:light-dark(#2a5a88,#a3c4e0);--tan:#d9c0a3;--pale:light-dark(#e2eaf1,#21364a);--soft:light-dark(#f3f0ea,#182634)}
+:root{color-scheme:light dark;--bg:light-dark(#fdfcfa,#111c28);--ink:light-dark(#26323f,#dfe6ec);--line:light-dark(#d9d3c8,#34475a);--brand:#234c74;--link:light-dark(#234c74,#a3c4e0);--tan:#c9a97f;--soft:light-dark(#f6f3ee,#182634);--pale:light-dark(#e6edf3,#21364a)}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-.home{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--brand);color:#fff}
-.in{width:100%;max-width:1240px;margin:auto}
-.bar{background:#fff;padding:12px max(5vw,16px);border-bottom:2px solid var(--tan)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.in{width:100%;max-width:1040px;margin:auto}
+.bar{background:#fff;padding:14px max(5vw,20px)}
 nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-nav a{color:#234c74;font-size:20px;font-weight:600;text-decoration:none}
-#lang{display:flex;flex:none;border:1px solid #234c74;border-radius:23px}
-#lang button{min-height:44px;border:0;border-radius:22px;padding:4px 14px;font:600 16px "Be Vietnam Pro",system-ui,sans-serif;background:none;color:#234c74;cursor:pointer}
+h1,h2,.name{font-family:Lora,Georgia,"Times New Roman",serif;font-weight:500;line-height:1.25;text-wrap:balance}
+.name{color:#234c74;font-size:23px;text-decoration:none}
+#lang{display:flex;flex:none;border:1px solid #234c74;border-radius:4px}
+#lang button{min-height:44px;border:0;border-radius:3px;padding:4px 14px;font:600 15px "Be Vietnam Pro",system-ui,sans-serif;background:none;color:#234c74;cursor:pointer}
 #lang button[aria-pressed=true]{background:#234c74;color:#fff}
-:focus-visible{outline:3px solid var(--link);outline-offset:3px}.bar :focus-visible{outline-color:#234c74}.home main :focus-visible,.head :focus-visible{outline-color:#fff}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}.bar :focus-visible{outline-color:#234c74}.head :focus-visible{outline-color:#fff}
 html[data-l=vi] [data-t=en],html[data-l=en] [data-t=vi]{display:none!important}
-h1,h2{margin:0;font-weight:600;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
-h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:clamp(21px,2.4vw,25px)}
-.home main{flex:1;display:flex;padding:clamp(28px,5vw,64px) max(5vw,16px)}
-.top{display:grid;gap:36px;align-items:center}.top p{margin:14px 0 24px;font-size:18px}
-.top svg{display:block;width:100%;height:auto;overflow:visible}
-@media(min-width:860px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
-.go{display:block;background:#fff;color:#234c74;border-radius:14px;padding:18px 22px;text-decoration:none;font-weight:600;font-size:18px;line-height:1.4}.go+.go{margin-top:12px}
-.go small{display:block;font-weight:400;font-size:15px;color:#4b6178}.go:hover{background:#f3f0ea}
-.head{background:var(--brand);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
-.head p{margin:10px 0 0;font-size:18px}.head a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margin-top:12px}
-.doc{max-width:760px;margin:auto;padding:clamp(24px,4vw,48px) 16px}
-.doc p{margin:0 0 14px}.doc section{padding-top:22px;margin-top:22px;border-top:1px solid var(--line)}
-.doc ul{margin:12px 0 0;padding-left:20px}.doc li+li{margin-top:12px}.doc li::marker{color:var(--link)}.doc b{font-weight:600}
-.doc section h2{color:var(--link)}
-.doc .call,.doc .note{border:0;border-radius:16px;padding:24px}.doc .call{background:var(--pale);margin-top:32px}.doc .note{background:var(--soft)}
-.doc .note p{margin:10px 0 0}.sign{text-align:right;font-weight:600;padding-top:20px}
-@media print{.bar #lang,.head a{display:none}.head{background:none;color:#000;padding:0 16px}}
+h1,h2{margin:0}h1{font-size:clamp(30px,4.4vw,44px)}h2{font-size:clamp(22px,2.5vw,26px);color:var(--link)}
+.crumb{padding:4px max(5vw,20px);font-size:15px;border-bottom:1px solid var(--line)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;color:var(--link)}.crumb i{font-style:normal;margin:0 8px;opacity:.6}
+.head{background:var(--brand);color:#fff;padding:clamp(30px,4.5vw,52px) max(5vw,20px)}
+.head p{margin:8px 0 0}.head a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margin-top:8px}
+.page{padding:clamp(28px,4.5vw,56px) max(5vw,20px) 72px}
+.page .lead{max-width:62ch;margin:0 0 28px}
+.go{display:flex;align-items:center;gap:18px;background:var(--soft);border:1px solid var(--line);padding:22px 24px;color:inherit;text-decoration:none;font-weight:600;line-height:1.45}
+.go+.go{margin-top:8px}.go span{flex:1}.go small{display:block;font-weight:400;font-size:15px}
+.go:after{content:"";flex:none;width:10px;height:10px;border:solid var(--tan);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.go:hover{border-color:var(--link);background:var(--pale)}
+.doc{max-width:720px;margin:auto}
+.doc p{margin:0 0 16px}.doc section{padding-top:28px;margin-top:28px;border-top:1px solid var(--line)}
+.doc ul{margin:14px 0 0;padding-left:20px}.doc li+li{margin-top:12px}.doc li::marker{color:var(--tan)}.doc b{font-weight:600}
+.doc .call,.doc .note{border:1px solid var(--line);padding:26px 24px}.doc .call{background:var(--pale);margin-top:36px}.doc .note{background:var(--soft)}
+.doc .note p{margin:12px 0 0}.doc .sign{font-family:Lora,Georgia,serif;font-size:21px;text-align:right;padding-top:24px}
+@media print{#lang,.crumb,.head a{display:none}.head{background:none;color:#000}}
 </style>
 </head>
-<body class="home">
-<div class="bar"><nav class="in"><a href="./">Patient’s Handbook</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div>
-<main><div class="in top"><div><div lang="vi" data-t="vi"><h1>Hướng dẫn dành cho bệnh nhân</h1><p>Chọn hướng dẫn phù hợp với điều trị của bạn.</p><a class="go" href="filling/">Hướng dẫn chăm sóc sau khi trám răng<small>Composite / Inlay-onlay sứ</small></a></div><div lang="en" data-t="en"><h1>Guides for patients</h1><p>Choose the guide for your treatment.</p><a class="go" href="filling/">Care instructions after a dental filling<small>Composite / Ceramic inlay-onlay</small></a></div></div><svg viewBox="0 0 1200 640" aria-hidden="true">
-<defs><clipPath id="m"><path d="M80 130Q340 40 600 100Q860 40 1120 130Q1040 560 600 570Q160 560 80 130Z"/></clipPath>
-<linearGradient id="t" x2="0" y2="1"><stop stop-color="#f7efe4"/><stop offset=".5" stop-color="#fff"/></linearGradient>
-<linearGradient id="h" x2="0" y2="1"><stop stop-color="#ecdcc8"/><stop offset="1" stop-color="#c9ab89"/></linearGradient></defs>
-<g clip-path="url(#m)"><path fill="#3b3038" d="M0 0h1200v640H0z"/><ellipse cx="600" cy="560" rx="330" ry="170" fill="#c58f92"/><ellipse cx="540" cy="535" rx="210" ry="105" fill="#d3a3a3"/><path d="M0 0h1200v230Q600 130 0 230Z" fill="#e2b0ae"/><g id="teeth"></g></g>
-<path d="M80 130Q340 40 600 100Q860 40 1120 130Q1040 560 600 570Q160 560 80 130Z" fill="none" stroke="#d79a9b" stroke-width="52" stroke-linejoin="round"/>
-<path d="M190 400Q330 588 600 592Q760 590 880 530" fill="none" stroke="#e8c3c0" stroke-width="12" stroke-linecap="round"/>
-<g transform="rotate(-14 800 360)"><path d="M590 296h210v52H590z" fill="#cfe3f7"/><path d="M600 290v56m26-56v56m26-56v56m26-56v56m26-56v56m26-56v56m26-56v56m26-56v56" stroke="#fff" stroke-width="15"/><path d="M588 346h232q60 0 110 14h300v52H920q-60-20-120-20H588q-22 0-22-23t22-23Z" fill="url(#h)"/><path d="M600 356h215q50 0 110 14h290" fill="none" stroke="#fff3e6" stroke-width="6" stroke-linecap="round"/></g>
-</svg>
-</div></main>
+<body>
+<div class="bar"><nav class="in"><a class="name" href="./">Patient’s Handbook</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div>
+<header class="head"><div class="in" lang="vi" data-t="vi"><h1>Hướng dẫn dành cho bệnh nhân</h1></div><div class="in" lang="en" data-t="en"><h1>Guides for patients</h1></div></header>
+<main class="page"><div class="in" lang="vi" data-t="vi"><p class="lead">Chọn hướng dẫn phù hợp với điều trị của bạn.</p><a class="go" href="filling/"><span>Hướng dẫn chăm sóc sau khi trám răng<small>Composite / Inlay-onlay sứ</small></span></a></div><div class="in" lang="en" data-t="en"><p class="lead">Choose the guide for your treatment.</p><a class="go" href="filling/"><span>Care instructions after a dental filling<small>Composite / Ceramic inlay-onlay</small></span></a></div></main>
 <script>
-{const $=i=>document.getElementById(i);let teeth='',xL=600,xR=600;
-[[112,175],[96,160],[92,166],[82,145],[78,125],[70,105]].forEach(([w,h],i)=>{const y=170+i*7,p=x=>`<path d="M${x+4} ${y+16}Q${x+w/2} ${y-22} ${x+w-4} ${y+16}L${x+w-3} ${y+h-22}Q${x+w-6} ${y+h} ${x+w-28} ${y+h}H${x+28}Q${x+6} ${y+h} ${x+3} ${y+h-22}Z" fill="url(#t)" stroke="#ddd2c8" stroke-width="3"/>`;xL-=w;teeth+=p(xL)+p(xR);xR+=w});
-$('teeth').innerHTML=teeth;}
 {
 const root=document.documentElement,set=l=>{root.lang=root.dataset.l=l;document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
 document.getElementById('lang').onclick=e=>{const l=e.target.dataset.l;if(!l)return;set(l);try{localStorage.setItem('smile-lang',l)}catch{}};

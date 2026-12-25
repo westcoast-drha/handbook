@@ -4,7 +4,7 @@ import re, os, html
 SIGN = 'Dr. Thanh Ha'  # tên ký cuối mọi bài
 GUIDES = [{
  'slug': 'filling',
- 'vi': {'title': 'Hướng dẫn chăm sóc sau khi trám răng', 'sub': 'Composite / Inlay-onlay sứ',
+ 'vi': {'title': 'Hướng dẫn chăm sóc sau khi trám răng', 'short': 'Trám răng', 'sub': 'Composite / Inlay-onlay sứ',
   'intro': ['Răng bạn vừa được điều trị vẫn còn tủy sống (mạch máu và thần kinh bên trong răng), nên cần một thời gian để thích nghi và ổn định trở lại. Đặc biệt với những lỗ sâu lớn nằm sát tủy, răng sẽ nhạy cảm hơn và cần thời gian phục hồi lâu hơn so với các lỗ sâu nông.', 'Vui lòng tuân thủ các hướng dẫn dưới đây để bảo vệ miếng trám và giúp răng phục hồi tốt nhất.'],
   'sections': [
    ('Trong những giờ đầu tiên, sau gây tê tại chỗ', ['**Tránh ăn nhai, uống đồ nóng khi thuốc tê vẫn còn tác dụng** để tránh chấn thương do cắn vào mô mềm hoặc bị bỏng niêm mạc miệng.', '**Đối với trẻ em** – Phụ huynh vui lòng trông bé, không để bé cắn môi, má, lưỡi khi còn tê.']),
@@ -14,7 +14,7 @@ GUIDES = [{
    ('Vệ sinh răng miệng hằng ngày', ['**Chải răng** – Vẫn duy trì chải răng đều đặn 2 lần/ngày bằng bàn chải lông mềm và kem đánh răng có fluoride. Chải nhẹ nhàng quanh khu vực vừa điều trị nếu nướu còn nhạy cảm.', '**Dùng chỉ nha khoa** – Tiếp tục làm sạch kẽ răng mỗi ngày. Đưa chỉ nhẹ nhàng, không giật mạnh tại kẽ răng có miếng trám/miếng trám sứ.']),
    ('Khi nào cần liên hệ ngay với bác sĩ?', ['Đau nhức dữ dội, đau tự phát (đặc biệt về đêm) hoặc không giảm khi dùng thuốc giảm đau.', 'Ê buốt không giảm sau 1 tuần, ngày càng nặng hơn, hoặc mỗi lần ăn uống nóng/lạnh xong vẫn còn đau kéo dài.', 'Khớp cắn cộm vướng không hết, cạnh miếng trám sắc nhọn làm rát lưỡi/má, hoặc bị lỏng, sứt mẻ, bong ra.', 'Sưng nướu, sưng mặt hoặc xuất hiện dịch/mủ quanh vùng răng điều trị.'], 'call')],
   'note': ('Lưu ý với lỗ sâu sát tủy', 'Với lỗ sâu lớn sát tủy, bác sĩ đã cố gắng bảo tồn tủy răng bằng thủ thuật che tủy (đặt vật liệu bảo vệ tủy trực tiếp hoặc gián tiếp). Tuy vậy, một số răng về sau vẫn có thể bị viêm tủy không hồi phục (đau dữ dội hoặc đau âm ỉ kéo dài) hoặc hoại tử tủy (có thể không đau, hoặc sưng, nổi mụn mủ ở nướu), và khi đó cần điều trị tủy. Vui lòng tái khám đúng hẹn, kể cả khi răng không đau, để bác sĩ kiểm tra và phát hiện sớm.')},
- 'en': {'title': 'Care instructions after a dental filling', 'sub': 'Composite / Ceramic inlay-onlay',
+ 'en': {'title': 'Care instructions after a dental filling', 'short': 'Dental filling', 'sub': 'Composite / Ceramic inlay-onlay',
   'intro': ['Your newly treated tooth still has a vital pulp (the blood vessels and nerve inside the tooth), so it needs some time to adapt and settle down. In particular, teeth with deep cavities close to the pulp are more sensitive and take longer to recover than teeth with shallow cavities.', 'Please follow the instructions below to protect your filling and help your tooth recover as well as possible.'],
   'sections': [
    ('In the first few hours, after local anaesthesia', ['**Do not chew food or have hot drinks while you are still numb**, to avoid injuring yourself by biting the soft tissues or burning the mucous membrane in your mouth.', '**For children** – Parents, please keep an eye on your child and do not let them bite their lips, cheeks or tongue while they are still numb.']),
@@ -28,36 +28,36 @@ HOME = {'vi': ('Hướng dẫn dành cho bệnh nhân', 'Chọn hướng dẫn p
         'en': ('Guides for patients', 'Choose the guide for your treatment.')}
 
 CSS = '''
-:root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#111c28);--ink:light-dark(#26384a,#dfe6ec);--line:light-dark(#e2dcd2,#31424f);--brand:#234c74;--link:light-dark(#2a5a88,#a3c4e0);--tan:#d9c0a3;--pale:light-dark(#e2eaf1,#21364a);--soft:light-dark(#f3f0ea,#182634)}
+:root{color-scheme:light dark;--bg:light-dark(#fdfcfa,#111c28);--ink:light-dark(#26323f,#dfe6ec);--line:light-dark(#d9d3c8,#34475a);--brand:#234c74;--link:light-dark(#234c74,#a3c4e0);--tan:#c9a97f;--soft:light-dark(#f6f3ee,#182634);--pale:light-dark(#e6edf3,#21364a)}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-.home{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--brand);color:#fff}
-.in{width:100%;max-width:1240px;margin:auto}
-.bar{background:#fff;padding:12px max(5vw,16px);border-bottom:2px solid var(--tan)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.in{width:100%;max-width:1040px;margin:auto}
+.bar{background:#fff;padding:14px max(5vw,20px)}
 nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-nav a{color:#234c74;font-size:20px;font-weight:600;text-decoration:none}
-#lang{display:flex;flex:none;border:1px solid #234c74;border-radius:23px}
-#lang button{min-height:44px;border:0;border-radius:22px;padding:4px 14px;font:600 16px "Be Vietnam Pro",system-ui,sans-serif;background:none;color:#234c74;cursor:pointer}
+h1,h2,.name{font-family:Lora,Georgia,"Times New Roman",serif;font-weight:500;line-height:1.25;text-wrap:balance}
+.name{color:#234c74;font-size:23px;text-decoration:none}
+#lang{display:flex;flex:none;border:1px solid #234c74;border-radius:4px}
+#lang button{min-height:44px;border:0;border-radius:3px;padding:4px 14px;font:600 15px "Be Vietnam Pro",system-ui,sans-serif;background:none;color:#234c74;cursor:pointer}
 #lang button[aria-pressed=true]{background:#234c74;color:#fff}
-:focus-visible{outline:3px solid var(--link);outline-offset:3px}.bar :focus-visible{outline-color:#234c74}.home main :focus-visible,.head :focus-visible{outline-color:#fff}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}.bar :focus-visible{outline-color:#234c74}.head :focus-visible{outline-color:#fff}
 html[data-l=vi] [data-t=en],html[data-l=en] [data-t=vi]{display:none!important}
-h1,h2{margin:0;font-weight:600;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
-h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:clamp(21px,2.4vw,25px)}
-.home main{flex:1;display:flex;padding:clamp(28px,5vw,64px) max(5vw,16px)}
-.top{display:grid;gap:36px;align-items:center}.top p{margin:14px 0 24px;font-size:18px}
-.top svg{display:block;width:100%;height:auto;overflow:visible}
-@media(min-width:860px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
-.go{display:block;background:#fff;color:#234c74;border-radius:14px;padding:18px 22px;text-decoration:none;font-weight:600;font-size:18px;line-height:1.4}.go+.go{margin-top:12px}
-.go small{display:block;font-weight:400;font-size:15px;color:#4b6178}.go:hover{background:#f3f0ea}
-.head{background:var(--brand);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
-.head p{margin:10px 0 0;font-size:18px}.head a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margin-top:12px}
-.doc{max-width:760px;margin:auto;padding:clamp(24px,4vw,48px) 16px}
-.doc p{margin:0 0 14px}.doc section{padding-top:22px;margin-top:22px;border-top:1px solid var(--line)}
-.doc ul{margin:12px 0 0;padding-left:20px}.doc li+li{margin-top:12px}.doc li::marker{color:var(--link)}.doc b{font-weight:600}
-.doc section h2{color:var(--link)}
-.doc .call,.doc .note{border:0;border-radius:16px;padding:24px}.doc .call{background:var(--pale);margin-top:32px}.doc .note{background:var(--soft)}
-.doc .note p{margin:10px 0 0}.sign{text-align:right;font-weight:600;padding-top:20px}
-@media print{.bar #lang,.head a{display:none}.head{background:none;color:#000;padding:0 16px}}
+h1,h2{margin:0}h1{font-size:clamp(30px,4.4vw,44px)}h2{font-size:clamp(22px,2.5vw,26px);color:var(--link)}
+.crumb{padding:4px max(5vw,20px);font-size:15px;border-bottom:1px solid var(--line)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;color:var(--link)}.crumb i{font-style:normal;margin:0 8px;opacity:.6}
+.head{background:var(--brand);color:#fff;padding:clamp(30px,4.5vw,52px) max(5vw,20px)}
+.head p{margin:8px 0 0}.head a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margin-top:8px}
+.page{padding:clamp(28px,4.5vw,56px) max(5vw,20px) 72px}
+.page .lead{max-width:62ch;margin:0 0 28px}
+.go{display:flex;align-items:center;gap:18px;background:var(--soft);border:1px solid var(--line);padding:22px 24px;color:inherit;text-decoration:none;font-weight:600;line-height:1.45}
+.go+.go{margin-top:8px}.go span{flex:1}.go small{display:block;font-weight:400;font-size:15px}
+.go:after{content:"";flex:none;width:10px;height:10px;border:solid var(--tan);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.go:hover{border-color:var(--link);background:var(--pale)}
+.doc{max-width:720px;margin:auto}
+.doc p{margin:0 0 16px}.doc section{padding-top:28px;margin-top:28px;border-top:1px solid var(--line)}
+.doc ul{margin:14px 0 0;padding-left:20px}.doc li+li{margin-top:12px}.doc li::marker{color:var(--tan)}.doc b{font-weight:600}
+.doc .call,.doc .note{border:1px solid var(--line);padding:26px 24px}.doc .call{background:var(--pale);margin-top:36px}.doc .note{background:var(--soft)}
+.doc .note p{margin:12px 0 0}.doc .sign{font-family:Lora,Georgia,serif;font-size:21px;text-align:right;padding-top:24px}
+@media print{#lang,.crumb,.head a{display:none}.head{background:none;color:#000}}
 '''
 JS = '''{
 const root=document.documentElement,set=l=>{root.lang=root.dataset.l=l;document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
@@ -68,7 +68,7 @@ set(l==='en'?'en':'vi');
 fmt = lambda s: re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', html.escape(s, quote=False))
 both = lambda f: ''.join(f(l) for l in ('vi', 'en'))
 
-def page(title, desc, home, body, up, extra=''):
+def page(title, desc, body, up):
     return f'''<!DOCTYPE html>
 <html lang="vi" data-l="vi">
 <head>
@@ -76,14 +76,14 @@ def page(title, desc, home, body, up, extra=''):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Lora:wght@500&display=swap">
 <style>{CSS}</style>
 </head>
-<body{' class="home"' if home else ''}>
-<div class="bar"><nav class="in"><a href="{up}">Patient’s Handbook</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div>
+<body>
+<div class="bar"><nav class="in"><a class="name" href="{up}">Patient’s Handbook</a><span id="lang" role="group" aria-label="Language / Ngôn ngữ"><button data-l="en" lang="en" aria-label="English">ENG</button><button data-l="vi" lang="vi" aria-label="Tiếng Việt">VIE</button></span></nav></div>
 {body}
 <script>
-{extra}{JS}
+{JS}
 </script>
 </body>
 </html>
@@ -98,10 +98,11 @@ def article(g, l):
 for g in GUIDES:
     jump = {'vi': 'Khi nào cần liên hệ ngay?', 'en': 'When to contact us right away'}
     head = both(lambda l: f'<div class="in" lang="{l}" data-t="{l}"><h1>{g[l]["title"]}</h1><p>{g[l]["sub"]}</p><a href="#call-{l}">{jump[l]}</a></div>')
+    crumb = both(lambda l: f'<span lang="{l}" data-t="{l}"><a href="../">{HOME[l][0]}</a><i>›</i>{g[l]["short"]}</span>')
     os.makedirs(g['slug'], exist_ok=True)
-    open(g['slug'] + '/index.html', 'w', encoding='utf-8').write(page(f'{g["en"]["title"]} | {g["vi"]["title"]}', f'{g["vi"]["title"]}. {g["en"]["title"]}.', False, f'<header class="head">{head}</header>\n<main>' + both(lambda l: article(g, l)) + '</main>', '../'))
+    open(g['slug'] + '/index.html', 'w', encoding='utf-8').write(page(f'{g["en"]["title"]} | {g["vi"]["title"]}', f'{g["vi"]["title"]}. {g["en"]["title"]}.', f'<div class="crumb"><div class="in">{crumb}</div></div>\n<header class="head">{head}</header>\n<main class="page">' + both(lambda l: article(g, l)) + '</main>', '../'))
 
-art = open('art.html', encoding='utf-8').read(); svg, teeth = art.split('<!--js-->')
-links = lambda l: ''.join(f'<a class="go" href="{g["slug"]}/">{g[l]["title"]}<small>{g[l]["sub"]}</small></a>' for g in GUIDES)
-intro = both(lambda l: f'<div lang="{l}" data-t="{l}"><h1>{HOME[l][0]}</h1><p>{HOME[l][1]}</p>{links(l)}</div>')
-open('index.html', 'w', encoding='utf-8').write(page('Patient’s Handbook', 'Hướng dẫn dành cho bệnh nhân. Guides for patients.', True, f'<main><div class="in top"><div>{intro}</div>{svg}</div></main>', './', '{const $=i=>document.getElementById(i);' + teeth.strip() + '}\n'))
+links = lambda l: ''.join(f'<a class="go" href="{g["slug"]}/"><span>{g[l]["title"]}<small>{g[l]["sub"]}</small></span></a>' for g in GUIDES)
+head = both(lambda l: f'<div class="in" lang="{l}" data-t="{l}"><h1>{HOME[l][0]}</h1></div>')
+body = both(lambda l: f'<div class="in" lang="{l}" data-t="{l}"><p class="lead">{HOME[l][1]}</p>{links(l)}</div>')
+open('index.html', 'w', encoding='utf-8').write(page('Patient’s Handbook', 'Hướng dẫn dành cho bệnh nhân. Guides for patients.', f'<header class="head">{head}</header>\n<main class="page">{body}</main>', './'))
