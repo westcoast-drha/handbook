@@ -1,7 +1,7 @@
 """Tạo trang chính và các trang hướng dẫn. Chạy: python3 build.py
 Thêm hướng dẫn mới: thêm một mục vào GUIDES. **chữ** là in đậm. Mục có 'call' được tô nổi bật."""
 import re, os, html
-SIGN = 'Dr. Thanh Ha'  # tên ký cuối mọi bài
+SIGN = {'vi': 'Bác sĩ T.T.Ha', 'en': 'Dr. T.T.Ha'}  # tên ký cuối mọi bài
 GUIDES = [{
  'slug': 'filling',
  'vi': {'title': 'Hướng dẫn chăm sóc sau khi trám răng', 'short': 'Trám răng', 'sub': 'Composite / Inlay-onlay sứ',
@@ -93,7 +93,7 @@ def article(g, l):
     d = g[l]; out = f'<article class="doc" lang="{l}" data-t="{l}">' + ''.join(f'<p>{fmt(p)}</p>' for p in d['intro'])
     for h, items, *k in d['sections']:
         out += f'<section{f" class=call id=call-{l}" if k else ""}><h2>{fmt(h)}</h2><ul>' + ''.join(f'<li>{fmt(i)}</li>' for i in items) + '</ul></section>'
-    return out + f'<section class="note"><h2>{fmt(d["note"][0])}</h2><p>{fmt(d["note"][1])}</p></section><p class="sign">{SIGN}</p></article>'
+    return out + f'<section class="note"><h2>{fmt(d["note"][0])}</h2><p>{fmt(d["note"][1])}</p></section><p class="sign">{SIGN[l]}</p></article>'
 
 for g in GUIDES:
     jump = {'vi': 'Khi nào cần liên hệ ngay?', 'en': 'When to contact us right away'}
